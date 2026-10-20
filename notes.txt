@@ -1,0 +1,59 @@
+building:
+cmake -S . -B build -G Ninja
+cmake --build build
+
+Relevant classes:
+llvm::Target
+llvm::MCRegisterInfo
+llvm::MCAsmInfo
+llvm::MCSubtargetInfo
+llvm::MCInstrInfo
+llvm::MCContext
+llvm::MCDisassembler
+llvm::MCInst
+llvm::MCOperand
+
+Tools:
+Compiling, note that the optimization flag may change and -g is good for debugging:
+clang --target=arm-none-eabi -mcpu=cortex-m3 -mthumb \
+    -ffreestanding -fno-builtin -O0 -g \
+    -c samples/foo.c -o foo_O0.o
+
+For assembly:
+clang \
+    --target=arm-none-eabi \
+    -mcpu=cortex-m3 \
+    -mthumb \
+    -O2 \
+    -S \
+    samples/foo.c \
+    -o foo.s
+
+Disassembly:
+llvm-objdump -dS foo_O2.o
+
+ELF container rather than the instructions:
+llvm-readelf -h -S -s -r foo_02.o
+
+ARM->llvm instruction analysis for assembly
+llvm-mc \
+    -triple=thumbv7m-none-eabi \
+    -mcpu=cortex-m3 \
+    -show-encoding \
+    -show-inst \
+    test.s
+
+Simulating a stripped black-box binary:
+llvm-strip --strip-all foo_O2.o -o foo_O2_stripped.o
+
+Compiling benchmark programs:
+clang \
+  --target=arm-none-eabi \
+  -mcpu=cortex-m4 \
+  -mthumb \
+  -O2 \
+  -ffreestanding \
+  -fno-builtin \
+  -Ishims \
+  -c third_party/Silhouette-Evaluation/workspace/beebs/src/bubblesort/libbubblesort.c \
+  -o build/bubblesort.o
