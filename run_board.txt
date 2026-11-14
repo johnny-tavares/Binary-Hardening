@@ -1,0 +1,15 @@
+openocd -f interface/stlink.cfg \
+    -c "transport select swd" \
+    -f target/stm32l4x.cfg
+
+telnet localhost 4444 on the other terminal
+
+reset halt
+load_image build/branch_prg-nop.bin 0x20001000 bin
+verify_image build/branch_prg-nop.bin 0x20001000 bin
+reg primask 1
+reg lr 0x2000100d
+reg pc 0x20001000
+
+reset run
+shutdown
