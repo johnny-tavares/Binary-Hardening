@@ -81,6 +81,13 @@ build CMakeFiles/binary-silhouette.dir/src/main.cpp.o: CXX_COMPILER__binary-silh
   OBJECT_FILE_DIR = CMakeFiles/binary-silhouette.dir/src
   TARGET_SUPPORT_DIR = CMakeFiles/binary-silhouette.dir
 
+build CMakeFiles/binary-silhouette.dir/src/ElfRewrite.cpp.o: CXX_COMPILER__binary-silhouette_unscanned_ /home/samsepiol/Desktop/binary-silhouette/src/ElfRewrite.cpp || cmake_object_order_depends_target_binary-silhouette
+  DEP_FILE = CMakeFiles/binary-silhouette.dir/src/ElfRewrite.cpp.o.d
+  FLAGS = -std=gnu++17   -D_GNU_SOURCE -D_GLIBCXX_USE_CXX11_ABI=1 -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+  OBJECT_DIR = CMakeFiles/binary-silhouette.dir
+  OBJECT_FILE_DIR = CMakeFiles/binary-silhouette.dir/src
+  TARGET_SUPPORT_DIR = CMakeFiles/binary-silhouette.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target binary-silhouette
@@ -89,7 +96,7 @@ build CMakeFiles/binary-silhouette.dir/src/main.cpp.o: CXX_COMPILER__binary-silh
 #############################################
 # Link the executable binary-silhouette
 
-build binary-silhouette: CXX_EXECUTABLE_LINKER__binary-silhouette_ CMakeFiles/binary-silhouette.dir/src/main.cpp.o | /usr/lib64/libLLVMSupport.a /usr/lib64/libLLVMObject.a /usr/lib64/libLLVMMC.a /usr/lib64/libLLVMMCDisassembler.a /usr/lib64/libLLVMTargetParser.a /usr/lib64/libLLVMARMInfo.a /usr/lib64/libLLVMARMDesc.a /usr/lib64/libLLVMARMDisassembler.a /usr/lib64/libLLVMARMDesc.a /usr/lib64/libLLVMObject.a /usr/lib64/libLLVMIRReader.a /usr/lib64/libLLVMBitReader.a /usr/lib64/libLLVMAsmParser.a /usr/lib64/libLLVMCore.a /usr/lib64/libLLVMRemarks.a /usr/lib64/libLLVMBitstreamReader.a /usr/lib64/libLLVMMCParser.a /usr/lib64/libLLVMTextAPI.a /usr/lib64/libLLVMMCDisassembler.a /usr/lib64/libLLVMARMInfo.a /usr/lib64/libLLVMMC.a /usr/lib64/libLLVMDebugInfoDWARFLowLevel.a /usr/lib64/libLLVMBinaryFormat.a /usr/lib64/libLLVMTargetParser.a /usr/lib64/libLLVMARMUtils.a /usr/lib64/libLLVMCodeGenTypes.a /usr/lib64/libLLVMSupport.a /usr/lib64/libz.so /usr/lib64/libzstd.so /usr/lib64/libLLVMDemangle.a
+build binary-silhouette: CXX_EXECUTABLE_LINKER__binary-silhouette_ CMakeFiles/binary-silhouette.dir/src/main.cpp.o CMakeFiles/binary-silhouette.dir/src/ElfRewrite.cpp.o | /usr/lib64/libLLVMSupport.a /usr/lib64/libLLVMObject.a /usr/lib64/libLLVMMC.a /usr/lib64/libLLVMMCDisassembler.a /usr/lib64/libLLVMTargetParser.a /usr/lib64/libLLVMARMInfo.a /usr/lib64/libLLVMARMDesc.a /usr/lib64/libLLVMARMDisassembler.a /usr/lib64/libLLVMARMDesc.a /usr/lib64/libLLVMObject.a /usr/lib64/libLLVMIRReader.a /usr/lib64/libLLVMBitReader.a /usr/lib64/libLLVMAsmParser.a /usr/lib64/libLLVMCore.a /usr/lib64/libLLVMRemarks.a /usr/lib64/libLLVMBitstreamReader.a /usr/lib64/libLLVMMCParser.a /usr/lib64/libLLVMTextAPI.a /usr/lib64/libLLVMMCDisassembler.a /usr/lib64/libLLVMARMInfo.a /usr/lib64/libLLVMMC.a /usr/lib64/libLLVMDebugInfoDWARFLowLevel.a /usr/lib64/libLLVMBinaryFormat.a /usr/lib64/libLLVMTargetParser.a /usr/lib64/libLLVMARMUtils.a /usr/lib64/libLLVMCodeGenTypes.a /usr/lib64/libLLVMSupport.a /usr/lib64/libz.so /usr/lib64/libzstd.so /usr/lib64/libLLVMDemangle.a
   DEP_FILE = CMakeFiles/binary-silhouette.dir/link.d
   LINK_FLAGS = -Wl,--dependency-file=CMakeFiles/binary-silhouette.dir/link.d
   LINK_LIBRARIES = /usr/lib64/libLLVMSupport.a  /usr/lib64/libLLVMObject.a  /usr/lib64/libLLVMMC.a  /usr/lib64/libLLVMMCDisassembler.a  /usr/lib64/libLLVMTargetParser.a  /usr/lib64/libLLVMARMInfo.a  /usr/lib64/libLLVMARMDesc.a  /usr/lib64/libLLVMARMDisassembler.a  /usr/lib64/libLLVMARMDesc.a  /usr/lib64/libLLVMObject.a  /usr/lib64/libLLVMIRReader.a  /usr/lib64/libLLVMBitReader.a  /usr/lib64/libLLVMAsmParser.a  /usr/lib64/libLLVMCore.a  /usr/lib64/libLLVMRemarks.a  /usr/lib64/libLLVMBitstreamReader.a  /usr/lib64/libLLVMMCParser.a  /usr/lib64/libLLVMTextAPI.a  /usr/lib64/libLLVMMCDisassembler.a  /usr/lib64/libLLVMARMInfo.a  /usr/lib64/libLLVMMC.a  /usr/lib64/libLLVMDebugInfoDWARFLowLevel.a  /usr/lib64/libLLVMBinaryFormat.a  /usr/lib64/libLLVMTargetParser.a  /usr/lib64/libLLVMARMUtils.a  /usr/lib64/libLLVMCodeGenTypes.a  /usr/lib64/libLLVMSupport.a  -lrt  -ldl  -lm  /usr/lib64/libz.so  /usr/lib64/libzstd.so  /usr/lib64/libLLVMDemangle.a

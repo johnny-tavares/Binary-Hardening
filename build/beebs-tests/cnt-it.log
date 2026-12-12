@@ -1,0 +1,418 @@
+
+=== .text ===
+0x00000000  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000004  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000008  t2B  	b.w	#-4    [BRANCH]    [LINKER RELOCATION]
+0x0000000c  t2B  	b.w	#-4    [BRANCH]    [LINKER RELOCATION]
+0x00000010  tPUSH  	push	{r4, r5, r7, lr}    [STORE]
+    -> [PENDING: Store form not supported yet]
+0x00000012  tMOVr  	mov	r12, r0
+0x00000014  tMOVi8  	movs	r0, #0
+0x00000016  tMOVi8  	movs	r1, #0
+0x00000018  tMOVi8  	movs	r2, #0
+0x0000001a  t2MOVi  	mov.w	lr, #0
+0x0000001e  tMOVi8  	movs	r3, #0
+0x00000020  t2LDRs  	ldr.w	r4, [r12, r1]    [LOAD]
+0x00000024  t2CMPri  	cmp.w	r4, #4294967295
+0x00000028  t2IT  	ittee	gt
+0x0000002a  tADDhirr  	addgt	r0, r4    [IT SLOT 1/4]
+0x0000002c  tADDi8  	addgt	r2, #1    [IT SLOT 2/4]
+0x0000002e  tADDhirr  	addle	r3, r4    [IT SLOT 3/4]
+0x00000030  t2ADDri  	addle.w	lr, lr, #1    [IT SLOT 4/4]
+0x00000034  t2ADDrr  	add.w	r4, r12, r1
+0x00000038  tLDRi  	ldr	r5, [r4, #4]    [LOAD]
+0x0000003a  tADDi8  	adds	r1, #40
+0x0000003c  tCMPi8  	cmp	r5, #0
+0x0000003e  t2IT  	ittee	mi
+0x00000040  tADDhirr  	addmi	r3, r5    [IT SLOT 1/4]
+0x00000042  t2ADDri  	addmi.w	lr, lr, #1    [IT SLOT 2/4]
+0x00000046  tADDhirr  	addpl	r0, r5    [IT SLOT 3/4]
+0x00000048  tADDi8  	addpl	r2, #1    [IT SLOT 4/4]
+0x0000004a  tLDRi  	ldr	r5, [r4, #8]    [LOAD]
+0x0000004c  tCMPi8  	cmp	r5, #0
+0x0000004e  t2IT  	ittee	mi
+0x00000050  tADDhirr  	addmi	r3, r5    [IT SLOT 1/4]
+0x00000052  t2ADDri  	addmi.w	lr, lr, #1    [IT SLOT 2/4]
+0x00000056  tADDhirr  	addpl	r0, r5    [IT SLOT 3/4]
+0x00000058  tADDi8  	addpl	r2, #1    [IT SLOT 4/4]
+0x0000005a  tLDRi  	ldr	r5, [r4, #12]    [LOAD]
+0x0000005c  tCMPi8  	cmp	r5, #0
+0x0000005e  t2IT  	ittee	mi
+0x00000060  tADDhirr  	addmi	r3, r5    [IT SLOT 1/4]
+0x00000062  t2ADDri  	addmi.w	lr, lr, #1    [IT SLOT 2/4]
+0x00000066  tADDhirr  	addpl	r0, r5    [IT SLOT 3/4]
+0x00000068  tADDi8  	addpl	r2, #1    [IT SLOT 4/4]
+0x0000006a  tLDRi  	ldr	r5, [r4, #16]    [LOAD]
+0x0000006c  tCMPi8  	cmp	r5, #0
+0x0000006e  t2IT  	ittee	mi
+0x00000070  tADDhirr  	addmi	r3, r5    [IT SLOT 1/4]
+0x00000072  t2ADDri  	addmi.w	lr, lr, #1    [IT SLOT 2/4]
+0x00000076  tADDhirr  	addpl	r0, r5    [IT SLOT 3/4]
+0x00000078  tADDi8  	addpl	r2, #1    [IT SLOT 4/4]
+0x0000007a  tLDRi  	ldr	r5, [r4, #20]    [LOAD]
+0x0000007c  tCMPi8  	cmp	r5, #0
+0x0000007e  t2IT  	ittee	mi
+0x00000080  tADDhirr  	addmi	r3, r5    [IT SLOT 1/4]
+0x00000082  t2ADDri  	addmi.w	lr, lr, #1    [IT SLOT 2/4]
+0x00000086  tADDhirr  	addpl	r0, r5    [IT SLOT 3/4]
+0x00000088  tADDi8  	addpl	r2, #1    [IT SLOT 4/4]
+0x0000008a  tLDRi  	ldr	r5, [r4, #24]    [LOAD]
+0x0000008c  tCMPi8  	cmp	r5, #0
+0x0000008e  t2IT  	ittee	mi
+0x00000090  tADDhirr  	addmi	r3, r5    [IT SLOT 1/4]
+0x00000092  t2ADDri  	addmi.w	lr, lr, #1    [IT SLOT 2/4]
+0x00000096  tADDhirr  	addpl	r0, r5    [IT SLOT 3/4]
+0x00000098  tADDi8  	addpl	r2, #1    [IT SLOT 4/4]
+0x0000009a  tLDRi  	ldr	r5, [r4, #28]    [LOAD]
+0x0000009c  tCMPi8  	cmp	r5, #0
+0x0000009e  t2IT  	ittee	mi
+0x000000a0  tADDhirr  	addmi	r3, r5    [IT SLOT 1/4]
+0x000000a2  t2ADDri  	addmi.w	lr, lr, #1    [IT SLOT 2/4]
+0x000000a6  tADDhirr  	addpl	r0, r5    [IT SLOT 3/4]
+0x000000a8  tADDi8  	addpl	r2, #1    [IT SLOT 4/4]
+0x000000aa  tLDRi  	ldr	r5, [r4, #32]    [LOAD]
+0x000000ac  tCMPi8  	cmp	r5, #0
+0x000000ae  t2IT  	ittee	mi
+0x000000b0  tADDhirr  	addmi	r3, r5    [IT SLOT 1/4]
+0x000000b2  t2ADDri  	addmi.w	lr, lr, #1    [IT SLOT 2/4]
+0x000000b6  tADDhirr  	addpl	r0, r5    [IT SLOT 3/4]
+0x000000b8  tADDi8  	addpl	r2, #1    [IT SLOT 4/4]
+0x000000ba  tLDRi  	ldr	r4, [r4, #36]    [LOAD]
+0x000000bc  tCMPi8  	cmp	r4, #0
+0x000000be  t2IT  	ittee	mi
+0x000000c0  tADDhirr  	addmi	r3, r4    [IT SLOT 1/4]
+0x000000c2  t2ADDri  	addmi.w	lr, lr, #1    [IT SLOT 2/4]
+0x000000c6  tADDhirr  	addpl	r0, r4    [IT SLOT 3/4]
+0x000000c8  tADDi8  	addpl	r2, #1    [IT SLOT 4/4]
+0x000000ca  t2CMPri  	cmp.w	r1, #400
+0x000000ce  tBcc  	bne	#-178    [BRANCH]    [TARGET: 0x00000020]
+0x000000d0  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x000000d4  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x000000d8  tSTRi  	str	r3, [r1]    [STORE]
+    -> 	strt	r3, [r1] [DIRECT]
+0x000000da  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x000000de  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x000000e2  t2STRi12  	str.w	lr, [r1]    [STORE]
+    -> 	strt	lr, [r1] [DIRECT]
+0x000000e6  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x000000ea  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x000000ee  tSTRi  	str	r0, [r1]    [STORE]
+    -> 	strt	r0, [r1] [DIRECT]
+0x000000f0  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x000000f4  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x000000f8  tSTRi  	str	r2, [r1]    [STORE]
+    -> 	strt	r2, [r1] [DIRECT]
+0x000000fa  tPOP  	pop	{r4, r5, r7, pc}    [LOAD]
+0x000000fc  tPUSH  	push	{r4, r5, r6, r7, lr}    [STORE]
+    -> [PENDING: Store form not supported yet]
+0x000000fe  t2MOVi16  	movw	r12, #65136
+0x00000102  t2MOVi16  	movw	r2, #0    [LINKER RELOCATION]
+0x00000106  t2MOVi16  	movw	r1, #5319
+0x0000010a  t2MOVTi16  	movt	r12, #65535
+0x0000010e  t2MOVTi16  	movt	r2, #0    [LINKER RELOCATION]
+0x00000112  t2MOVi  	mov.w	lr, #133
+0x00000116  t2MOVTi16  	movt	r1, #4145
+0x0000011a  t2MOVi16  	movw	r3, #8095
+0x0000011e  tHINT  	nop    [STORE]    [LOAD]
+0x00000120  tLDRi  	ldr	r4, [r2]    [LOAD]
+0x00000122  t2MUL  	mul	r4, r4, lr
+0x00000126  tADDi8  	adds	r4, #81
+0x00000128  t2SMMUL  	smmul	r5, r4, r1
+0x0000012c  tASRri  	asrs	r6, r5, #9
+0x0000012e  t2ADDrs  	add.w	r5, r6, r5, lsr #31
+0x00000132  t2MLS  	mls	r5, r5, r3, r4
+0x00000136  t2ADDrr  	add.w	r4, r0, r12
+0x0000013a  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x0000013c  t2STRi12  	str.w	r5, [r4, #400]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000140  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000142  t2ADDri  	adds.w	r12, r12, #80
+0x00000146  t2MUL  	mul	r5, r5, lr
+0x0000014a  t2ADDri  	add.w	r5, r5, #81
+0x0000014e  t2SMMUL  	smmul	r6, r5, r1
+0x00000152  t2ASRri  	asr.w	r7, r6, #9
+0x00000156  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000015a  t2MLS  	mls	r5, r6, r3, r5
+0x0000015e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000160  t2STRi12  	str.w	r5, [r4, #404]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000164  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000166  t2MUL  	mul	r5, r5, lr
+0x0000016a  t2ADDri  	add.w	r5, r5, #81
+0x0000016e  t2SMMUL  	smmul	r6, r5, r1
+0x00000172  t2ASRri  	asr.w	r7, r6, #9
+0x00000176  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000017a  t2MLS  	mls	r5, r6, r3, r5
+0x0000017e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000180  t2STRi12  	str.w	r5, [r4, #408]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000184  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000186  t2MUL  	mul	r5, r5, lr
+0x0000018a  t2ADDri  	add.w	r5, r5, #81
+0x0000018e  t2SMMUL  	smmul	r6, r5, r1
+0x00000192  t2ASRri  	asr.w	r7, r6, #9
+0x00000196  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000019a  t2MLS  	mls	r5, r6, r3, r5
+0x0000019e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x000001a0  t2STRi12  	str.w	r5, [r4, #412]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x000001a4  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x000001a6  t2MUL  	mul	r5, r5, lr
+0x000001aa  t2ADDri  	add.w	r5, r5, #81
+0x000001ae  t2SMMUL  	smmul	r6, r5, r1
+0x000001b2  t2ASRri  	asr.w	r7, r6, #9
+0x000001b6  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x000001ba  t2MLS  	mls	r5, r6, r3, r5
+0x000001be  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x000001c0  t2STRi12  	str.w	r5, [r4, #416]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x000001c4  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x000001c6  t2MUL  	mul	r5, r5, lr
+0x000001ca  t2ADDri  	add.w	r5, r5, #81
+0x000001ce  t2SMMUL  	smmul	r6, r5, r1
+0x000001d2  t2ASRri  	asr.w	r7, r6, #9
+0x000001d6  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x000001da  t2MLS  	mls	r5, r6, r3, r5
+0x000001de  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x000001e0  t2STRi12  	str.w	r5, [r4, #420]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x000001e4  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x000001e6  t2MUL  	mul	r5, r5, lr
+0x000001ea  t2ADDri  	add.w	r5, r5, #81
+0x000001ee  t2SMMUL  	smmul	r6, r5, r1
+0x000001f2  t2ASRri  	asr.w	r7, r6, #9
+0x000001f6  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x000001fa  t2MLS  	mls	r5, r6, r3, r5
+0x000001fe  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000200  t2STRi12  	str.w	r5, [r4, #424]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000204  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000206  t2MUL  	mul	r5, r5, lr
+0x0000020a  t2ADDri  	add.w	r5, r5, #81
+0x0000020e  t2SMMUL  	smmul	r6, r5, r1
+0x00000212  t2ASRri  	asr.w	r7, r6, #9
+0x00000216  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000021a  t2MLS  	mls	r5, r6, r3, r5
+0x0000021e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000220  t2STRi12  	str.w	r5, [r4, #428]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000224  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000226  t2MUL  	mul	r5, r5, lr
+0x0000022a  t2ADDri  	add.w	r5, r5, #81
+0x0000022e  t2SMMUL  	smmul	r6, r5, r1
+0x00000232  t2ASRri  	asr.w	r7, r6, #9
+0x00000236  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000023a  t2MLS  	mls	r5, r6, r3, r5
+0x0000023e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000240  t2STRi12  	str.w	r5, [r4, #432]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000244  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000246  t2MUL  	mul	r5, r5, lr
+0x0000024a  t2ADDri  	add.w	r5, r5, #81
+0x0000024e  t2SMMUL  	smmul	r6, r5, r1
+0x00000252  t2ASRri  	asr.w	r7, r6, #9
+0x00000256  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000025a  t2MLS  	mls	r5, r6, r3, r5
+0x0000025e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000260  t2STRi12  	str.w	r5, [r4, #436]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000264  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000266  t2MUL  	mul	r5, r5, lr
+0x0000026a  t2ADDri  	add.w	r5, r5, #81
+0x0000026e  t2SMMUL  	smmul	r6, r5, r1
+0x00000272  t2ASRri  	asr.w	r7, r6, #9
+0x00000276  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000027a  t2MLS  	mls	r5, r6, r3, r5
+0x0000027e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000280  t2STRi12  	str.w	r5, [r4, #440]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000284  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000286  t2MUL  	mul	r5, r5, lr
+0x0000028a  t2ADDri  	add.w	r5, r5, #81
+0x0000028e  t2SMMUL  	smmul	r6, r5, r1
+0x00000292  t2ASRri  	asr.w	r7, r6, #9
+0x00000296  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000029a  t2MLS  	mls	r5, r6, r3, r5
+0x0000029e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x000002a0  t2STRi12  	str.w	r5, [r4, #444]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x000002a4  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x000002a6  t2MUL  	mul	r5, r5, lr
+0x000002aa  t2ADDri  	add.w	r5, r5, #81
+0x000002ae  t2SMMUL  	smmul	r6, r5, r1
+0x000002b2  t2ASRri  	asr.w	r7, r6, #9
+0x000002b6  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x000002ba  t2MLS  	mls	r5, r6, r3, r5
+0x000002be  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x000002c0  t2STRi12  	str.w	r5, [r4, #448]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x000002c4  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x000002c6  t2MUL  	mul	r5, r5, lr
+0x000002ca  t2ADDri  	add.w	r5, r5, #81
+0x000002ce  t2SMMUL  	smmul	r6, r5, r1
+0x000002d2  t2ASRri  	asr.w	r7, r6, #9
+0x000002d6  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x000002da  t2MLS  	mls	r5, r6, r3, r5
+0x000002de  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x000002e0  t2STRi12  	str.w	r5, [r4, #452]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x000002e4  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x000002e6  t2MUL  	mul	r5, r5, lr
+0x000002ea  t2ADDri  	add.w	r5, r5, #81
+0x000002ee  t2SMMUL  	smmul	r6, r5, r1
+0x000002f2  t2ASRri  	asr.w	r7, r6, #9
+0x000002f6  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x000002fa  t2MLS  	mls	r5, r6, r3, r5
+0x000002fe  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000300  t2STRi12  	str.w	r5, [r4, #456]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000304  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000306  t2MUL  	mul	r5, r5, lr
+0x0000030a  t2ADDri  	add.w	r5, r5, #81
+0x0000030e  t2SMMUL  	smmul	r6, r5, r1
+0x00000312  t2ASRri  	asr.w	r7, r6, #9
+0x00000316  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000031a  t2MLS  	mls	r5, r6, r3, r5
+0x0000031e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000320  t2STRi12  	str.w	r5, [r4, #460]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000324  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000326  t2MUL  	mul	r5, r5, lr
+0x0000032a  t2ADDri  	add.w	r5, r5, #81
+0x0000032e  t2SMMUL  	smmul	r6, r5, r1
+0x00000332  t2ASRri  	asr.w	r7, r6, #9
+0x00000336  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000033a  t2MLS  	mls	r5, r6, r3, r5
+0x0000033e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000340  t2STRi12  	str.w	r5, [r4, #464]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000344  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000346  t2MUL  	mul	r5, r5, lr
+0x0000034a  t2ADDri  	add.w	r5, r5, #81
+0x0000034e  t2SMMUL  	smmul	r6, r5, r1
+0x00000352  t2ASRri  	asr.w	r7, r6, #9
+0x00000356  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000035a  t2MLS  	mls	r5, r6, r3, r5
+0x0000035e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000360  t2STRi12  	str.w	r5, [r4, #468]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000364  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000366  t2MUL  	mul	r5, r5, lr
+0x0000036a  t2ADDri  	add.w	r5, r5, #81
+0x0000036e  t2SMMUL  	smmul	r6, r5, r1
+0x00000372  t2ASRri  	asr.w	r7, r6, #9
+0x00000376  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000037a  t2MLS  	mls	r5, r6, r3, r5
+0x0000037e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x00000380  t2STRi12  	str.w	r5, [r4, #472]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x00000384  tLDRi  	ldr	r5, [r2]    [LOAD]
+0x00000386  t2MUL  	mul	r5, r5, lr
+0x0000038a  t2ADDri  	add.w	r5, r5, #81
+0x0000038e  t2SMMUL  	smmul	r6, r5, r1
+0x00000392  t2ASRri  	asr.w	r7, r6, #9
+0x00000396  t2ADDrs  	add.w	r6, r7, r6, lsr #31
+0x0000039a  t2MLS  	mls	r5, r6, r3, r5
+0x0000039e  tSTRi  	str	r5, [r2]    [STORE]
+    -> 	strt	r5, [r2] [DIRECT]
+0x000003a0  t2STRi12  	str.w	r5, [r4, #476]    [STORE]
+    -> [PENDING: Byte offset exceeds STRT range]
+0x000003a4  t2Bcc  	bne.w	#-648    [BRANCH]    [TARGET: 0x00000120]
+0x000003a8  tMOVi8  	movs	r0, #0
+0x000003aa  tPOP  	pop	{r4, r5, r6, r7, pc}    [LOAD]
+0x000003ac  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x000003b0  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x000003b4  tLDRi  	ldr	r0, [r1]    [LOAD]
+0x000003b6  tMOVi8  	movs	r2, #133
+0x000003b8  tMUL  	muls	r0, r2, r0
+0x000003ba  t2MOVi16  	movw	r2, #5319
+0x000003be  tADDi8  	adds	r0, #81
+0x000003c0  t2MOVTi16  	movt	r2, #4145
+0x000003c4  t2SMMUL  	smmul	r2, r0, r2
+0x000003c8  tASRri  	asrs	r3, r2, #9
+0x000003ca  t2ADDrs  	add.w	r2, r3, r2, lsr #31
+0x000003ce  t2MOVi16  	movw	r3, #8095
+0x000003d2  t2MLS  	mls	r0, r2, r3, r0
+0x000003d6  tSTRi  	str	r0, [r1]    [STORE]
+    -> 	strt	r0, [r1] [DIRECT]
+0x000003d8  tBX  	bx	lr    [BRANCH]
+0x000003da  tHINT  	nop    [STORE]    [LOAD]
+0x000003dc  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x000003e0  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x000003e4  tMOVi8  	movs	r2, #0
+0x000003e6  tMOVi8  	movs	r0, #0
+0x000003e8  tSTRi  	str	r2, [r1]    [STORE]
+    -> 	strt	r2, [r1] [DIRECT]
+0x000003ea  tBX  	bx	lr    [BRANCH]
+0x000003ec  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x000003f0  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x000003f4  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x000003f8  tMOVi8  	movs	r2, #0
+0x000003fa  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x000003fe  tSTRi  	str	r2, [r1]    [STORE]
+    -> 	strt	r2, [r1] [DIRECT]
+0x00000400  t2B  	b.w	#-4    [BRANCH]    [LINKER RELOCATION]
+0x00000404  t2MOVi16  	movw	r1, #62077
+0x00000408  t2MOVTi16  	movt	r1, #65529
+0x0000040c  tADDhirr  	add	r0, r1
+0x0000040e  t2CLZ  	clz	r0, r0
+0x00000412  tLSRri  	lsrs	r0, r0, #5
+0x00000414  tBX  	bx	lr    [BRANCH]
+Branch: 0x000000ce -> 0x000000ce
+Target: 0x00000020 -> 0x00000020
+Branch: 0x000003a4 -> 0x000003d4
+Target: 0x00000120 -> 0x00000128
+Rewritten stores: 27
+Preserved IT blocks: 10
+Rewritten stores inside IT blocks: 0
+0x000000ce  	bne.w	#-178    [ 7f f4 a7 af ]
+0x000000da  	strt	r3, [r1]    [ 41 f8 00 3e ]
+0x000000e6  	strt	lr, [r1]    [ 41 f8 00 ee ]
+0x000000f2  	strt	r0, [r1]    [ 41 f8 00 0e ]
+0x000000fe  	strt	r2, [r1]    [ 41 f8 00 2e ]
+0x00000142  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000168  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x0000018a  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x000001ac  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x000001ce  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x000001f0  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000212  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000234  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000256  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000278  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x0000029a  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x000002bc  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x000002de  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000300  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000322  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000344  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000366  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x00000388  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x000003aa  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x000003cc  	strt	r5, [r2]    [ 42 f8 00 5e ]
+0x000003d4  	bne.w	#-688    [ 7f f4 a8 ae ]
+0x00000406  	strt	r0, [r1]    [ 41 f8 00 0e ]
+0x0000041a  	strt	r2, [r1]    [ 41 f8 00 2e ]
+0x00000432  	strt	r2, [r1]    [ 41 f8 00 2e ]
+Total encoded .text bytes: 1100
+Verified encoded instruction stream
+Wrote ELF: build/beebs-tests/cnt-it.o (.text: 1046 -> 1100 bytes)

@@ -1,0 +1,1349 @@
+
+=== .text ===
+0x00000000  t2STMDB_UPD  	push.w	{r4, r5, r6, r7, r8, r9, r10, r11, lr}    [STORE]
+    -> [PENDING: Store form not supported yet]
+0x00000004  tSUBspi  	sub	sp, #28
+0x00000006  tMOVr  	mov	r9, r0
+0x00000008  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x0000000c  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000010  tLDRBi  	ldrb	r7, [r0]    [LOAD]
+0x00000012  t2LDRi12  	ldr.w	r12, [sp, #64]    [LOAD]
+0x00000016  t2MOVi16  	movw	r11, #0    [LINKER RELOCATION]
+0x0000001a  tMOVr  	mov	r10, r1
+0x0000001c  tCMPi8  	cmp	r7, #0
+0x0000001e  t2MOVTi16  	movt	r11, #0    [LINKER RELOCATION]
+0x00000022  tBcc  	bne	#204    [BRANCH]    [TARGET: 0x000000f2]
+0x00000024  tMOVi8  	movs	r7, #1
+0x00000026  tSTRBi  	strb	r7, [r0]    [STORE]
+    -> 	strbt	r7, [r0] [DIRECT]
+0x00000028  tMOVi8  	movs	r0, #2
+0x0000002a  tMOVi8  	movs	r6, #4
+0x0000002c  tMOVi8  	movs	r5, #8
+0x0000002e  tMOVi8  	movs	r4, #16
+0x00000030  tMOVi8  	movs	r1, #32
+0x00000032  t2MOVi  	mov.w	lr, #64
+0x00000036  t2MOVi  	mov.w	r8, #128
+0x0000003a  t2STRDi8  	strd	r7, r0, [r11, #4]    [STORE]
+    -> 	strt	r7, [r11, #4] [DIRECT]
+    -> 	strt	r0, [r11, #8] [DIRECT]
+0x0000003e  t2STRDi8  	strd	r6, r5, [r11, #12]    [STORE]
+    -> 	strt	r6, [r11, #12] [DIRECT]
+    -> 	strt	r5, [r11, #16] [DIRECT]
+0x00000042  t2STRDi8  	strd	r4, r1, [r11, #20]    [STORE]
+    -> 	strt	r4, [r11, #20] [DIRECT]
+    -> 	strt	r1, [r11, #24] [DIRECT]
+0x00000046  t2STRDi8  	strd	lr, r8, [r11, #28]    [STORE]
+    -> 	strt	lr, [r11, #28] [DIRECT]
+    -> 	strt	r8, [r11, #32] [DIRECT]
+0x0000004a  t2MOVi  	mov.w	r0, #256
+0x0000004e  t2MOVi  	mov.w	r1, #512
+0x00000052  t2MOVi  	mov.w	r7, #1024
+0x00000056  t2MOVi  	mov.w	r6, #2048
+0x0000005a  t2MOVi  	mov.w	r5, #4096
+0x0000005e  t2MOVi  	mov.w	r4, #8192
+0x00000062  t2MOVi  	mov.w	lr, #16384
+0x00000066  t2MOVi  	mov.w	r8, #32768
+0x0000006a  t2STRi12  	str.w	r0, [r11, #36]    [STORE]
+    -> 	strt	r0, [r11, #36] [DIRECT]
+0x0000006e  t2STRi12  	str.w	r1, [r11, #40]    [STORE]
+    -> 	strt	r1, [r11, #40] [DIRECT]
+0x00000072  t2STRi12  	str.w	r7, [r11, #44]    [STORE]
+    -> 	strt	r7, [r11, #44] [DIRECT]
+0x00000076  t2STRDi8  	strd	r6, r5, [r11, #48]    [STORE]
+    -> 	strt	r6, [r11, #48] [DIRECT]
+    -> 	strt	r5, [r11, #52] [DIRECT]
+0x0000007a  t2STRDi8  	strd	r4, lr, [r11, #56]    [STORE]
+    -> 	strt	r4, [r11, #56] [DIRECT]
+    -> 	strt	lr, [r11, #60] [DIRECT]
+0x0000007e  t2STRi12  	str.w	r8, [r11, #64]    [STORE]
+    -> 	strt	r8, [r11, #64] [DIRECT]
+0x00000082  t2MOVi  	mov.w	r0, #65536
+0x00000086  t2MOVi  	mov.w	r1, #131072
+0x0000008a  t2MOVi  	mov.w	r7, #262144
+0x0000008e  t2MOVi  	mov.w	r6, #524288
+0x00000092  t2MOVi  	mov.w	r5, #1048576
+0x00000096  t2MOVi  	mov.w	r4, #2097152
+0x0000009a  t2MOVi  	mov.w	lr, #4194304
+0x0000009e  t2MOVi  	mov.w	r8, #8388608
+0x000000a2  t2STRi12  	str.w	r0, [r11, #68]    [STORE]
+    -> 	strt	r0, [r11, #68] [DIRECT]
+0x000000a6  t2STRi12  	str.w	r1, [r11, #72]    [STORE]
+    -> 	strt	r1, [r11, #72] [DIRECT]
+0x000000aa  t2STRi12  	str.w	r7, [r11, #76]    [STORE]
+    -> 	strt	r7, [r11, #76] [DIRECT]
+0x000000ae  t2STRDi8  	strd	r6, r5, [r11, #80]    [STORE]
+    -> 	strt	r6, [r11, #80] [DIRECT]
+    -> 	strt	r5, [r11, #84] [DIRECT]
+0x000000b2  t2STRDi8  	strd	r4, lr, [r11, #88]    [STORE]
+    -> 	strt	r4, [r11, #88] [DIRECT]
+    -> 	strt	lr, [r11, #92] [DIRECT]
+0x000000b6  t2STRi12  	str.w	r8, [r11, #96]    [STORE]
+    -> 	strt	r8, [r11, #96] [DIRECT]
+0x000000ba  t2MOVi  	mov.w	r0, #16777216
+0x000000be  t2MOVi  	mov.w	r1, #33554432
+0x000000c2  t2MOVi  	mov.w	r7, #67108864
+0x000000c6  t2MOVi  	mov.w	r6, #134217728
+0x000000ca  t2MOVi  	mov.w	r5, #268435456
+0x000000ce  t2MOVi  	mov.w	r4, #536870912
+0x000000d2  t2MOVi  	mov.w	lr, #1073741824
+0x000000d6  t2MOVi  	mov.w	r8, #2147483648
+0x000000da  t2STRi12  	str.w	r0, [r11, #100]    [STORE]
+    -> 	strt	r0, [r11, #100] [DIRECT]
+0x000000de  t2STRi12  	str.w	r1, [r11, #104]    [STORE]
+    -> 	strt	r1, [r11, #104] [DIRECT]
+0x000000e2  t2STRi12  	str.w	r7, [r11, #108]    [STORE]
+    -> 	strt	r7, [r11, #108] [DIRECT]
+0x000000e6  t2STRDi8  	strd	r6, r5, [r11, #112]    [STORE]
+    -> 	strt	r6, [r11, #112] [DIRECT]
+    -> 	strt	r5, [r11, #116] [DIRECT]
+0x000000ea  t2STRDi8  	strd	r4, lr, [r11, #120]    [STORE]
+    -> 	strt	r4, [r11, #120] [DIRECT]
+    -> 	strt	lr, [r11, #124] [DIRECT]
+0x000000ee  t2STRi12  	str.w	r8, [r11, #128]    [STORE]
+    -> 	strt	r8, [r11, #128] [DIRECT]
+0x000000f2  t2LDRi12  	ldr.w	r0, [r12]    [LOAD]
+0x000000f6  tCMPi8  	cmp	r0, #0
+0x000000f8  t2Bcc  	beq.w	#452    [BRANCH]    [TARGET: 0x000002c0]
+0x000000fc  t2MOVi  	mov.w	r8, #0
+0x00000100  tMOVi8  	movs	r1, #0
+0x00000102  tMOVi8  	movs	r7, #0
+0x00000104  t2STRi12  	str.w	r10, [sp, #8]    [STORE]
+    -> 	strt	r10, [sp, #8] [DIRECT]
+0x00000108  t2STRi12  	str.w	r8, [r12]    [STORE]
+    -> 	strt	r8, [r12] [DIRECT]
+0x0000010c  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000110  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000114  t2ADDrr  	add.w	r10, r0, r8
+0x00000118  t2LDRBi12  	ldrb.w	r0, [r10, #28]    [LOAD]
+0x0000011c  tMOVi8  	movs	r5, #0
+0x0000011e  tMOVr  	mov	r4, r3
+0x00000120  tCMPi8  	cmp	r0, #32
+0x00000122  t2IT  	itt	hi
+0x00000124  t2MVNi  	mvnhi	r5, #127    [IT SLOT 1/2]
+0x00000128  tMOVr  	movhi	r4, r2    [IT SLOT 2/2]
+0x0000012a  tADDhirr  	add	r5, r11
+0x0000012c  t2LDRBi12  	ldrb.w	r12, [r10, #56]    [LOAD]
+0x00000130  t2LDRs  	ldr.w	r5, [r5, r0, lsl #2]    [LOAD]
+0x00000134  t2CMPri  	cmp.w	r12, #32
+0x00000138  t2MOVi  	mov.w	r11, #0
+0x0000013c  tMOVr  	mov	r0, r3
+0x0000013e  t2IT  	itt	hi
+0x00000140  t2MVNi  	mvnhi	r11, #127    [IT SLOT 1/2]
+0x00000144  tMOVr  	movhi	r0, r2    [IT SLOT 2/2]
+0x00000146  tTST  	tst	r4, r5
+0x00000148  t2MOVi16  	movw	r5, #0    [LINKER RELOCATION]
+0x0000014c  t2MOVTi16  	movt	r5, #0    [LINKER RELOCATION]
+0x00000150  tADDhirr  	add	r5, r11
+0x00000152  t2LDRs  	ldr.w	r12, [r5, r12, lsl #2]    [LOAD]
+0x00000156  t2LSLri  	lsl.w	r5, r1, #2
+0x0000015a  t2LDRBi12  	ldrb.w	r4, [r10, #27]    [LOAD]
+0x0000015e  t2ADDri  	add.w	r5, r5, #2
+0x00000162  t2LDRBi12  	ldrb.w	lr, [r10, #26]    [LOAD]
+0x00000166  t2IT  	it	eq
+0x00000168  tLSLri  	lsleq	r5, r1, #2    [IT SLOT 1/1]
+0x0000016a  tMOVi8  	movs	r1, #0
+0x0000016c  t2MOVi16  	movw	r6, #0    [LINKER RELOCATION]
+0x00000170  tCMPi8  	cmp	r4, #32
+0x00000172  t2IT  	it	hi
+0x00000174  t2MVNi  	mvnhi	r1, #127    [IT SLOT 1/1]
+0x00000178  t2MOVTi16  	movt	r6, #0    [LINKER RELOCATION]
+0x0000017c  tADDhirr  	add	r1, r6
+0x0000017e  t2LDRs  	ldr.w	r1, [r1, r4, lsl #2]    [LOAD]
+0x00000182  tMOVr  	mov	r4, r3
+0x00000184  t2IT  	it	hi
+0x00000186  tMOVr  	movhi	r4, r2    [IT SLOT 1/1]
+0x00000188  tTST  	tst	r4, r1
+0x0000018a  t2IT  	it	ne
+0x0000018c  tADDi8  	addne	r5, #1    [IT SLOT 1/1]
+0x0000018e  tLSLri  	lsls	r1, r7, #2
+0x00000190  t2TSTrr  	tst.w	r0, r12
+0x00000194  t2LDRBi12  	ldrb.w	r0, [r10, #55]    [LOAD]
+0x00000198  t2ADDri  	add.w	r4, r1, #2
+0x0000019c  t2MOVi  	mov.w	r1, #0
+0x000001a0  t2IT  	it	eq
+0x000001a2  tLSLri  	lsleq	r4, r7, #2    [IT SLOT 1/1]
+0x000001a4  tCMPi8  	cmp	r0, #32
+0x000001a6  t2IT  	it	hi
+0x000001a8  t2MVNi  	mvnhi	r1, #127    [IT SLOT 1/1]
+0x000001ac  tADDhirr  	add	r1, r6
+0x000001ae  tMOVr  	mov	r7, r3
+0x000001b0  t2LDRs  	ldr.w	r0, [r1, r0, lsl #2]    [LOAD]
+0x000001b4  t2IT  	it	hi
+0x000001b6  tMOVr  	movhi	r7, r2    [IT SLOT 1/1]
+0x000001b8  tTST  	tst	r7, r0
+0x000001ba  t2MOVi  	mov.w	r0, #0
+0x000001be  tMOVr  	mov	r1, r3
+0x000001c0  t2MOVi16  	movw	r7, #0    [LINKER RELOCATION]
+0x000001c4  t2IT  	it	ne
+0x000001c6  tADDi8  	addne	r4, #1    [IT SLOT 1/1]
+0x000001c8  t2CMPri  	cmp.w	lr, #32
+0x000001cc  t2IT  	itt	hi
+0x000001ce  t2MVNi  	mvnhi	r0, #127    [IT SLOT 1/2]
+0x000001d2  tMOVr  	movhi	r1, r2    [IT SLOT 2/2]
+0x000001d4  t2MOVTi16  	movt	r7, #0    [LINKER RELOCATION]
+0x000001d8  tADDhirr  	add	r0, r7
+0x000001da  t2LDRBi12  	ldrb.w	r12, [r10, #54]    [LOAD]
+0x000001de  t2LDRs  	ldr.w	lr, [r0, lr, lsl #2]    [LOAD]
+0x000001e2  t2CMPri  	cmp.w	r12, #32
+0x000001e6  t2MOVi  	mov.w	r7, #0
+0x000001ea  tMOVr  	mov	r11, r3
+0x000001ec  t2IT  	itt	hi
+0x000001ee  t2MVNi  	mvnhi	r7, #127    [IT SLOT 1/2]
+0x000001f2  tMOVr  	movhi	r11, r2    [IT SLOT 2/2]
+0x000001f4  t2TSTrr  	tst.w	r1, lr
+0x000001f8  t2LSLri  	lsl.w	r1, r5, #2
+0x000001fc  t2LDRBi12  	ldrb.w	r0, [r10, #25]    [LOAD]
+0x00000200  t2ADDri  	add.w	r1, r1, #2
+0x00000204  t2IT  	it	eq
+0x00000206  tLSLri  	lsleq	r1, r5, #2    [IT SLOT 1/1]
+0x00000208  tMOVi8  	movs	r5, #0
+0x0000020a  tCMPi8  	cmp	r0, #32
+0x0000020c  t2IT  	it	hi
+0x0000020e  t2MVNi  	mvnhi	r5, #127    [IT SLOT 1/1]
+0x00000212  tADDhirr  	add	r5, r6
+0x00000214  t2LDRs  	ldr.w	r0, [r5, r0, lsl #2]    [LOAD]
+0x00000218  tMOVr  	mov	r5, r3
+0x0000021a  t2IT  	it	hi
+0x0000021c  tMOVr  	movhi	r5, r2    [IT SLOT 1/1]
+0x0000021e  tTST  	tst	r5, r0
+0x00000220  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000224  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000228  tADDhirr  	add	r0, r7
+0x0000022a  t2LDRs  	ldr.w	r0, [r0, r12, lsl #2]    [LOAD]
+0x0000022e  t2IT  	it	ne
+0x00000230  tADDi8  	addne	r1, #1    [IT SLOT 1/1]
+0x00000232  t2TSTrr  	tst.w	r11, r0
+0x00000236  t2LSLri  	lsl.w	r0, r4, #2
+0x0000023a  t2ADDri  	add.w	r7, r0, #2
+0x0000023e  t2LDRBi12  	ldrb.w	r0, [r10, #53]    [LOAD]
+0x00000242  t2MOVi16  	movw	r11, #0    [LINKER RELOCATION]
+0x00000246  t2MOVi  	mov.w	r6, #0
+0x0000024a  t2MOVTi16  	movt	r11, #0    [LINKER RELOCATION]
+0x0000024e  t2IT  	it	eq
+0x00000250  tLSLri  	lsleq	r7, r4, #2    [IT SLOT 1/1]
+0x00000252  tCMPi8  	cmp	r0, #32
+0x00000254  t2IT  	it	hi
+0x00000256  t2MVNi  	mvnhi	r6, #127    [IT SLOT 1/1]
+0x0000025a  tADDhirr  	add	r6, r11
+0x0000025c  t2LDRs  	ldr.w	r0, [r6, r0, lsl #2]    [LOAD]
+0x00000260  tMOVr  	mov	r6, r3
+0x00000262  t2IT  	it	hi
+0x00000264  tMOVr  	movhi	r6, r2    [IT SLOT 1/1]
+0x00000266  tTST  	tst	r6, r0
+0x00000268  t2SUBri  	sub.w	r8, r8, #4
+0x0000026c  t2IT  	it	ne
+0x0000026e  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x00000270  t2ADDri  	adds.w	r0, r8, #28
+0x00000274  t2Bcc  	bne.w	#-364    [BRANCH]    [TARGET: 0x0000010c]
+0x00000278  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x0000027c  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000280  tSTRi  	str	r1, [r0]    [STORE]
+    -> 	strt	r1, [r0] [DIRECT]
+0x00000282  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000286  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x0000028a  tSTRi  	str	r7, [r0]    [STORE]
+    -> 	strt	r7, [r0] [DIRECT]
+0x0000028c  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000290  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000294  t2LDRi12  	ldr.w	r10, [sp, #8]    [LOAD]
+0x00000298  t2SUBri  	sub.w	r4, r0, #12
+0x0000029c  tMOVi8  	movs	r6, #1
+0x0000029e  t2ADDri  	add.w	r8, sp, #12
+0x000002a2  tHINT  	nop    [STORE]    [LOAD]
+0x000002a4  tMOVr  	mov	r0, r6
+0x000002a6  tMOVr  	mov	r1, r8
+0x000002a8  tBL  	bl	#-4    [CALL]    [LINKER RELOCATION]
+0x000002ac  tADDrSPi  	add	r2, sp, #12
+0x000002ae  tLDMIA  	ldm	r2, {r0, r1, r2}    [LOAD]
+0x000002b0  tADDi8  	adds	r6, #1
+0x000002b2  t2ADDri  	add.w	r3, r4, #24
+0x000002b6  tCMPi8  	cmp	r6, #17
+0x000002b8  t2ADDri  	add.w	r4, r4, #12
+0x000002bc  tSTMIA_UPD  	stm	r3!, {r0, r1, r2}    [STORE]
+    -> [PENDING: Store form not supported yet]
+0x000002be  tBcc  	bne	#-30    [BRANCH]    [TARGET: 0x000002a4]
+0x000002c0  t2MOVi  	mov.w	r12, #0
+0x000002c4  t2MOVi  	mov.w	r8, #0
+0x000002c8  tMOVi8  	movs	r6, #0
+0x000002ca  tHINT  	nop    [STORE]    [LOAD]
+0x000002cc  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x000002d0  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x000002d4  t2ADDrr  	add.w	r3, r0, r8
+0x000002d8  t2LDRBi12  	ldrb.w	r1, [r3, #32]    [LOAD]
+0x000002dc  tMOVi8  	movs	r7, #0
+0x000002de  tMOVr  	mov	r5, r10
+0x000002e0  tCMPi8  	cmp	r1, #32
+0x000002e2  t2IT  	itt	hi
+0x000002e4  t2MVNi  	mvnhi	r7, #127    [IT SLOT 1/2]
+0x000002e8  tMOVr  	movhi	r5, r9    [IT SLOT 2/2]
+0x000002ea  tADDhirr  	add	r7, r11
+0x000002ec  t2LDRBi12  	ldrb.w	r4, [r3, #64]    [LOAD]
+0x000002f0  t2LDRs  	ldr.w	r7, [r7, r1, lsl #2]    [LOAD]
+0x000002f4  tMOVi8  	movs	r2, #0
+0x000002f6  tMOVr  	mov	r1, r10
+0x000002f8  tCMPi8  	cmp	r4, #32
+0x000002fa  t2IT  	itt	hi
+0x000002fc  t2MVNi  	mvnhi	r2, #127    [IT SLOT 1/2]
+0x00000300  tMOVr  	movhi	r1, r9    [IT SLOT 2/2]
+0x00000302  tADDhirr  	add	r2, r11
+0x00000304  tTST  	tst	r5, r7
+0x00000306  tLDRBi  	ldrb	r7, [r3, #31]    [LOAD]
+0x00000308  t2LDRs  	ldr.w	r2, [r2, r4, lsl #2]    [LOAD]
+0x0000030c  t2LSLri  	lsl.w	r4, r6, #2
+0x00000310  t2ADDri  	add.w	r5, r4, #2
+0x00000314  t2MOVi  	mov.w	r4, #0
+0x00000318  t2LDRBi12  	ldrb.w	lr, [r3, #30]    [LOAD]
+0x0000031c  t2IT  	it	eq
+0x0000031e  tLSLri  	lsleq	r5, r6, #2    [IT SLOT 1/1]
+0x00000320  tCMPi8  	cmp	r7, #32
+0x00000322  t2IT  	it	hi
+0x00000324  t2MVNi  	mvnhi	r4, #127    [IT SLOT 1/1]
+0x00000328  tADDhirr  	add	r4, r11
+0x0000032a  t2LDRs  	ldr.w	r4, [r4, r7, lsl #2]    [LOAD]
+0x0000032e  tMOVr  	mov	r6, r10
+0x00000330  t2IT  	it	hi
+0x00000332  tMOVr  	movhi	r6, r9    [IT SLOT 1/1]
+0x00000334  tTST  	tst	r6, r4
+0x00000336  t2IT  	it	ne
+0x00000338  tADDi8  	addne	r5, #1    [IT SLOT 1/1]
+0x0000033a  t2LSLri  	lsl.w	r4, r12, #2
+0x0000033e  tTST  	tst	r1, r2
+0x00000340  t2LDRBi12  	ldrb.w	r1, [r3, #63]    [LOAD]
+0x00000344  t2ADDri  	add.w	r7, r4, #2
+0x00000348  t2MOVi  	mov.w	r0, #0
+0x0000034c  t2IT  	it	eq
+0x0000034e  t2LSLri  	lsleq.w	r7, r12, #2    [IT SLOT 1/1]
+0x00000352  tCMPi8  	cmp	r1, #32
+0x00000354  t2IT  	it	hi
+0x00000356  t2MVNi  	mvnhi	r0, #127    [IT SLOT 1/1]
+0x0000035a  tADDhirr  	add	r0, r11
+0x0000035c  t2LDRs  	ldr.w	r0, [r0, r1, lsl #2]    [LOAD]
+0x00000360  tMOVr  	mov	r2, r10
+0x00000362  t2IT  	it	hi
+0x00000364  tMOVr  	movhi	r2, r9    [IT SLOT 1/1]
+0x00000366  tTST  	tst	r2, r0
+0x00000368  t2MOVi  	mov.w	r0, #0
+0x0000036c  tMOVr  	mov	r1, r10
+0x0000036e  t2IT  	it	ne
+0x00000370  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x00000372  t2CMPri  	cmp.w	lr, #32
+0x00000376  t2IT  	itt	hi
+0x00000378  t2MVNi  	mvnhi	r0, #127    [IT SLOT 1/2]
+0x0000037c  tMOVr  	movhi	r1, r9    [IT SLOT 2/2]
+0x0000037e  tADDhirr  	add	r0, r11
+0x00000380  t2LDRBi12  	ldrb.w	r2, [r3, #62]    [LOAD]
+0x00000384  t2LDRs  	ldr.w	r6, [r0, lr, lsl #2]    [LOAD]
+0x00000388  tCMPi8  	cmp	r2, #32
+0x0000038a  t2MOVi  	mov.w	r4, #0
+0x0000038e  tMOVr  	mov	r0, r10
+0x00000390  t2IT  	itt	hi
+0x00000392  t2MVNi  	mvnhi	r4, #127    [IT SLOT 1/2]
+0x00000396  tMOVr  	movhi	r0, r9    [IT SLOT 2/2]
+0x00000398  tTST  	tst	r1, r6
+0x0000039a  t2LSLri  	lsl.w	r6, r5, #2
+0x0000039e  tLDRBi  	ldrb	r1, [r3, #29]    [LOAD]
+0x000003a0  t2ADDri  	add.w	r6, r6, #2
+0x000003a4  t2IT  	it	eq
+0x000003a6  tLSLri  	lsleq	r6, r5, #2    [IT SLOT 1/1]
+0x000003a8  tMOVi8  	movs	r5, #0
+0x000003aa  tCMPi8  	cmp	r1, #32
+0x000003ac  t2IT  	it	hi
+0x000003ae  t2MVNi  	mvnhi	r5, #127    [IT SLOT 1/1]
+0x000003b2  tADDhirr  	add	r5, r11
+0x000003b4  t2LDRs  	ldr.w	r1, [r5, r1, lsl #2]    [LOAD]
+0x000003b8  tMOVr  	mov	r5, r10
+0x000003ba  t2IT  	it	hi
+0x000003bc  tMOVr  	movhi	r5, r9    [IT SLOT 1/1]
+0x000003be  tTST  	tst	r5, r1
+0x000003c0  t2ADDrr  	add.w	r1, r11, r4
+0x000003c4  t2LDRs  	ldr.w	r1, [r1, r2, lsl #2]    [LOAD]
+0x000003c8  t2IT  	it	ne
+0x000003ca  tADDi8  	addne	r6, #1    [IT SLOT 1/1]
+0x000003cc  tTST  	tst	r0, r1
+0x000003ce  t2LSLri  	lsl.w	r0, r7, #2
+0x000003d2  t2LDRBi12  	ldrb.w	r1, [r3, #61]    [LOAD]
+0x000003d6  t2ADDri  	add.w	r12, r0, #2
+0x000003da  t2MOVi  	mov.w	r2, #0
+0x000003de  t2IT  	it	eq
+0x000003e0  t2LSLri  	lsleq.w	r12, r7, #2    [IT SLOT 1/1]
+0x000003e4  tCMPi8  	cmp	r1, #32
+0x000003e6  t2IT  	it	hi
+0x000003e8  t2MVNi  	mvnhi	r2, #127    [IT SLOT 1/1]
+0x000003ec  tADDhirr  	add	r2, r11
+0x000003ee  t2LDRs  	ldr.w	r1, [r2, r1, lsl #2]    [LOAD]
+0x000003f2  tMOVr  	mov	r2, r10
+0x000003f4  t2IT  	it	hi
+0x000003f6  tMOVr  	movhi	r2, r9    [IT SLOT 1/1]
+0x000003f8  tTST  	tst	r2, r1
+0x000003fa  t2SUBri  	sub.w	r8, r8, #4
+0x000003fe  t2IT  	it	ne
+0x00000400  t2ADDri  	addne.w	r12, r12, #1    [IT SLOT 1/1]
+0x00000404  t2ADDri  	adds.w	r1, r8, #32
+0x00000408  t2Bcc  	bne.w	#-320    [BRANCH]    [TARGET: 0x000002cc]
+0x0000040c  t2MOVi16  	movw	r8, #0    [LINKER RELOCATION]
+0x00000410  t2LDRi12  	ldr.w	r10, [sp, #68]    [LOAD]
+0x00000414  tMOVi8  	movs	r5, #1
+0x00000416  tMOVi8  	movs	r4, #16
+0x00000418  t2ADDri  	add.w	r9, sp, #24
+0x0000041c  t2MOVTi16  	movt	r8, #0    [LINKER RELOCATION]
+0x00000420  tMOVr  	mov	r1, r5
+0x00000422  t2CMPri  	cmp.w	r10, #1
+0x00000426  t2IT  	it	eq
+0x00000428  tMOVr  	moveq	r1, r4    [IT SLOT 1/1]
+0x0000042a  t2ADDrs  	add.w	r1, r1, r1, lsl #1
+0x0000042e  t2ADDrs  	add.w	r2, r8, r1, lsl #2
+0x00000432  t2LDRs  	ldr.w	r1, [r8, r1, lsl #2]    [LOAD]
+0x00000436  t2LDRDi8  	ldrd	r2, r3, [r2, #4]    [LOAD]
+0x0000043a  tMOVr  	mov	r0, r12
+0x0000043c  tMOVr  	mov	r7, r6
+0x0000043e  tMOVr  	mov	r6, r12
+0x00000440  t2STRi12  	str.w	r9, [sp]    [STORE]
+    -> 	strt	r9, [sp] [DIRECT]
+0x00000444  tBL  	bl	#-4    [CALL]    [LINKER RELOCATION]
+0x00000448  tLDRspi  	ldr	r0, [sp, #24]    [LOAD]
+0x0000044a  tSUBi8  	subs	r4, #1
+0x0000044c  t2EORrr  	eor.w	r12, r0, r7
+0x00000450  t2ADDri  	add.w	r5, r5, #1
+0x00000454  t2STRi12  	str.w	r12, [sp, #24]    [STORE]
+    -> 	strt	r12, [sp, #24] [DIRECT]
+0x00000458  tBcc  	bne	#-60    [BRANCH]    [TARGET: 0x00000420]
+0x0000045a  tLDRspi  	ldr	r0, [sp, #72]    [LOAD]
+0x0000045c  t2MOVi16  	movw	r11, #0    [LINKER RELOCATION]
+0x00000460  t2MOVi16  	movw	r8, #0    [LINKER RELOCATION]
+0x00000464  t2MOVi  	mov.w	r10, #0
+0x00000468  t2MOVTi16  	movt	r11, #0    [LINKER RELOCATION]
+0x0000046c  tMOVi8  	movs	r7, #0
+0x0000046e  tMOVi8  	movs	r4, #0
+0x00000470  t2MOVTi16  	movt	r8, #0    [LINKER RELOCATION]
+0x00000474  t2STRDi8  	strd	r10, r10, [r0]    [STORE]
+    -> 	strt	r10, [r0] [DIRECT]
+    -> 	strt	r10, [r0, #4] [DIRECT]
+0x00000478  t2ADDrr  	add.w	r3, r11, r10
+0x0000047c  tLSLri  	lsls	r5, r7, #1
+0x0000047e  t2LDRBi12  	ldrb.w	r7, [r3, #32]    [LOAD]
+0x00000482  tMOVi8  	movs	r1, #0
+0x00000484  t2LDRBi12  	ldrb.w	lr, [r3, #29]    [LOAD]
+0x00000488  t2LDRBi12  	ldrb.w	r9, [r3, #30]    [LOAD]
+0x0000048c  tLDRBi  	ldrb	r2, [r3, #31]    [LOAD]
+0x0000048e  tCMPi8  	cmp	r7, #32
+0x00000490  t2IT  	it	hi
+0x00000492  t2MVNi  	mvnhi	r1, #127    [IT SLOT 1/1]
+0x00000496  tADDhirr  	add	r1, r8
+0x00000498  tMOVr  	mov	r0, r12
+0x0000049a  t2LDRs  	ldr.w	r1, [r1, r7, lsl #2]    [LOAD]
+0x0000049e  t2IT  	it	hi
+0x000004a0  tMOVr  	movhi	r0, r6    [IT SLOT 1/1]
+0x000004a2  tTST  	tst	r0, r1
+0x000004a4  tLDRspi  	ldr	r0, [sp, #72]    [LOAD]
+0x000004a6  t2IT  	it	ne
+0x000004a8  tADDi8  	addne	r5, #1    [IT SLOT 1/1]
+0x000004aa  tSTRi  	str	r5, [r0, #4]    [STORE]
+    -> 	strt	r5, [r0, #4] [DIRECT]
+0x000004ac  t2LDRBi12  	ldrb.w	r0, [r3, #64]    [LOAD]
+0x000004b0  tLSLri  	lsls	r1, r4, #1
+0x000004b2  tMOVi8  	movs	r4, #0
+0x000004b4  tCMPi8  	cmp	r0, #32
+0x000004b6  t2IT  	it	hi
+0x000004b8  t2MVNi  	mvnhi	r4, #127    [IT SLOT 1/1]
+0x000004bc  tADDhirr  	add	r4, r8
+0x000004be  t2LDRs  	ldr.w	r0, [r4, r0, lsl #2]    [LOAD]
+0x000004c2  tMOVr  	mov	r7, r12
+0x000004c4  t2IT  	it	hi
+0x000004c6  tMOVr  	movhi	r7, r6    [IT SLOT 1/1]
+0x000004c8  tTST  	tst	r7, r0
+0x000004ca  tLDRspi  	ldr	r0, [sp, #72]    [LOAD]
+0x000004cc  t2MOVi  	mov.w	r4, #0
+0x000004d0  t2IT  	it	ne
+0x000004d2  tADDi8  	addne	r1, #1    [IT SLOT 1/1]
+0x000004d4  tSTRi  	str	r1, [r0]    [STORE]
+    -> 	strt	r1, [r0] [DIRECT]
+0x000004d6  tCMPi8  	cmp	r2, #32
+0x000004d8  t2IT  	it	hi
+0x000004da  t2MVNi  	mvnhi	r4, #127    [IT SLOT 1/1]
+0x000004de  tADDhirr  	add	r4, r8
+0x000004e0  t2LDRs  	ldr.w	r2, [r4, r2, lsl #2]    [LOAD]
+0x000004e4  t2LSLri  	lsl.w	r0, r5, #1
+0x000004e8  tMOVr  	mov	r5, r12
+0x000004ea  t2IT  	it	hi
+0x000004ec  tMOVr  	movhi	r5, r6    [IT SLOT 1/1]
+0x000004ee  tTST  	tst	r5, r2
+0x000004f0  tLDRspi  	ldr	r2, [sp, #72]    [LOAD]
+0x000004f2  t2IT  	it	ne
+0x000004f4  tADDi8  	addne	r0, #1    [IT SLOT 1/1]
+0x000004f6  tSTRi  	str	r0, [r2, #4]    [STORE]
+    -> 	strt	r0, [r2, #4] [DIRECT]
+0x000004f8  t2LDRBi12  	ldrb.w	r2, [r3, #63]    [LOAD]
+0x000004fc  tMOVi8  	movs	r4, #0
+0x000004fe  tCMPi8  	cmp	r2, #32
+0x00000500  t2IT  	it	hi
+0x00000502  t2MVNi  	mvnhi	r4, #127    [IT SLOT 1/1]
+0x00000506  tADDhirr  	add	r4, r8
+0x00000508  t2LDRs  	ldr.w	r2, [r4, r2, lsl #2]    [LOAD]
+0x0000050c  tMOVr  	mov	r5, r12
+0x0000050e  t2IT  	it	hi
+0x00000510  tMOVr  	movhi	r5, r6    [IT SLOT 1/1]
+0x00000512  tTST  	tst	r5, r2
+0x00000514  tLDRspi  	ldr	r2, [sp, #72]    [LOAD]
+0x00000516  t2LSLri  	lsl.w	r1, r1, #1
+0x0000051a  t2IT  	it	ne
+0x0000051c  tADDi8  	addne	r1, #1    [IT SLOT 1/1]
+0x0000051e  tSTRi  	str	r1, [r2]    [STORE]
+    -> 	strt	r1, [r2] [DIRECT]
+0x00000520  tMOVi8  	movs	r2, #0
+0x00000522  t2CMPri  	cmp.w	r9, #32
+0x00000526  t2IT  	it	hi
+0x00000528  t2MVNi  	mvnhi	r2, #127    [IT SLOT 1/1]
+0x0000052c  tADDhirr  	add	r2, r8
+0x0000052e  t2LDRs  	ldr.w	r2, [r2, r9, lsl #2]    [LOAD]
+0x00000532  tMOVr  	mov	r4, r12
+0x00000534  t2IT  	it	hi
+0x00000536  tMOVr  	movhi	r4, r6    [IT SLOT 1/1]
+0x00000538  tTST  	tst	r4, r2
+0x0000053a  tLDRspi  	ldr	r2, [sp, #72]    [LOAD]
+0x0000053c  t2LSLri  	lsl.w	r0, r0, #1
+0x00000540  t2IT  	it	ne
+0x00000542  tADDi8  	addne	r0, #1    [IT SLOT 1/1]
+0x00000544  tSTRi  	str	r0, [r2, #4]    [STORE]
+    -> 	strt	r0, [r2, #4] [DIRECT]
+0x00000546  t2LDRBi12  	ldrb.w	r4, [r3, #62]    [LOAD]
+0x0000054a  tLSLri  	lsls	r2, r1, #1
+0x0000054c  tMOVi8  	movs	r1, #0
+0x0000054e  tCMPi8  	cmp	r4, #32
+0x00000550  t2IT  	it	hi
+0x00000552  t2MVNi  	mvnhi	r1, #127    [IT SLOT 1/1]
+0x00000556  tADDhirr  	add	r1, r8
+0x00000558  t2LDRs  	ldr.w	r1, [r1, r4, lsl #2]    [LOAD]
+0x0000055c  tMOVr  	mov	r5, r12
+0x0000055e  t2IT  	it	hi
+0x00000560  tMOVr  	movhi	r5, r6    [IT SLOT 1/1]
+0x00000562  tTST  	tst	r5, r1
+0x00000564  tLDRspi  	ldr	r1, [sp, #72]    [LOAD]
+0x00000566  t2LSLri  	lsl.w	r7, r0, #1
+0x0000056a  t2MOVi  	mov.w	r0, #0
+0x0000056e  t2IT  	it	ne
+0x00000570  tADDi8  	addne	r2, #1    [IT SLOT 1/1]
+0x00000572  tSTRi  	str	r2, [r1]    [STORE]
+    -> 	strt	r2, [r1] [DIRECT]
+0x00000574  t2CMPri  	cmp.w	lr, #32
+0x00000578  t2IT  	it	hi
+0x0000057a  t2MVNi  	mvnhi	r0, #127    [IT SLOT 1/1]
+0x0000057e  tADDhirr  	add	r0, r8
+0x00000580  t2LDRs  	ldr.w	r0, [r0, lr, lsl #2]    [LOAD]
+0x00000584  tMOVr  	mov	r1, r12
+0x00000586  t2IT  	it	hi
+0x00000588  tMOVr  	movhi	r1, r6    [IT SLOT 1/1]
+0x0000058a  tTST  	tst	r1, r0
+0x0000058c  tLDRspi  	ldr	r0, [sp, #72]    [LOAD]
+0x0000058e  t2IT  	it	ne
+0x00000590  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x00000592  tSTRi  	str	r7, [r0, #4]    [STORE]
+    -> 	strt	r7, [r0, #4] [DIRECT]
+0x00000594  t2LDRBi12  	ldrb.w	r0, [r3, #61]    [LOAD]
+0x00000598  tMOVi8  	movs	r1, #0
+0x0000059a  tCMPi8  	cmp	r0, #32
+0x0000059c  t2IT  	it	hi
+0x0000059e  t2MVNi  	mvnhi	r1, #127    [IT SLOT 1/1]
+0x000005a2  tADDhirr  	add	r1, r8
+0x000005a4  t2LDRs  	ldr.w	r0, [r1, r0, lsl #2]    [LOAD]
+0x000005a8  t2LSLri  	lsl.w	r4, r2, #1
+0x000005ac  tMOVr  	mov	r2, r12
+0x000005ae  t2IT  	it	hi
+0x000005b0  tMOVr  	movhi	r2, r6    [IT SLOT 1/1]
+0x000005b2  tTST  	tst	r2, r0
+0x000005b4  t2SUBri  	sub.w	r10, r10, #4
+0x000005b8  t2IT  	it	ne
+0x000005ba  tADDi8  	addne	r4, #1    [IT SLOT 1/1]
+0x000005bc  t2ADDri  	adds.w	r0, r10, #32
+0x000005c0  tLDRspi  	ldr	r0, [sp, #72]    [LOAD]
+0x000005c2  tSTRi  	str	r4, [r0]    [STORE]
+    -> 	strt	r4, [r0] [DIRECT]
+0x000005c4  t2Bcc  	bne.w	#-336    [BRANCH]    [TARGET: 0x00000478]
+0x000005c8  tADDspi  	add	sp, #28
+0x000005ca  t2LDMIA_UPD  	pop.w	{r4, r5, r6, r7, r8, r9, r10, r11, pc}    [LOAD]
+0x000005ce  tHINT  	nop    [STORE]    [LOAD]
+0x000005d0  tSUBrr  	subs	r3, r2, r3
+0x000005d2  t2IT  	it	le
+0x000005d4  tMOVr  	movle	r3, r2    [IT SLOT 1/1]
+0x000005d6  t2MOVi16  	movw	r2, #0    [LINKER RELOCATION]
+0x000005da  t2MOVTi16  	movt	r2, #0    [LINKER RELOCATION]
+0x000005de  t2LDRs  	ldr.w	r2, [r2, r3, lsl #2]    [LOAD]
+0x000005e2  t2IT  	it	le
+0x000005e4  tMOVr  	movle	r0, r1    [IT SLOT 1/1]
+0x000005e6  tAND  	ands	r0, r2
+0x000005e8  t2IT  	it	ne
+0x000005ea  tMOVi8  	movne	r0, #1    [IT SLOT 1/1]
+0x000005ec  tBX  	bx	lr    [BRANCH]
+0x000005ee  tHINT  	nop    [STORE]    [LOAD]
+0x000005f0  t2STMDB_UPD  	push.w	{r4, r5, r6, r7, r8, r9, r10, r11, lr}    [STORE]
+    -> [PENDING: Store form not supported yet]
+0x000005f4  tSUBspi  	sub	sp, #4
+0x000005f6  t2MOVi16  	movw	r2, #0    [LINKER RELOCATION]
+0x000005fa  t2MOVTi16  	movt	r2, #0    [LINKER RELOCATION]
+0x000005fe  tLDRi  	ldr	r7, [r2]    [LOAD]
+0x00000600  t2MOVi16  	movw	r3, #0    [LINKER RELOCATION]
+0x00000604  tCMPi8  	cmp	r0, #16
+0x00000606  t2MOVTi16  	movt	r3, #0    [LINKER RELOCATION]
+0x0000060a  t2Bcc  	bhi.w	#434    [BRANCH]    [TARGET: 0x000007c0]
+0x0000060e  tMOVi8  	movs	r6, #1
+0x00000610  t2LSLrr  	lsl.w	r0, r6, r0
+0x00000614  t2MOVi16  	movw	r6, #518
+0x00000618  t2MOVTi16  	movt	r6, #1
+0x0000061c  tTST  	tst	r0, r6
+0x0000061e  t2Bcc  	beq.w	#414    [BRANCH]    [TARGET: 0x000007c0]
+0x00000622  t2ANDri  	and	r0, r7, #1
+0x00000626  t2ORRrs  	orr.w	r0, r7, r0, lsl #28
+0x0000062a  tLDRi  	ldr	r7, [r3]    [LOAD]
+0x0000062c  t2LSRri  	lsr.w	r12, r0, #1
+0x00000630  t2STRi12  	str.w	r12, [r2]    [STORE]
+    -> 	strt	r12, [r2] [DIRECT]
+0x00000634  t2ANDri  	and	r2, r7, #1
+0x00000638  t2ORRrs  	orr.w	r7, r7, r2, lsl #28
+0x0000063c  t2LSRri  	lsr.w	r9, r7, #1
+0x00000640  t2MOVi16  	movw	lr, #0    [LINKER RELOCATION]
+0x00000644  t2STRi12  	str.w	r9, [r3]    [STORE]
+    -> 	strt	r9, [r3] [DIRECT]
+0x00000648  tMOVi8  	movs	r3, #0
+0x0000064a  t2MOVTi16  	movt	lr, #0    [LINKER RELOCATION]
+0x0000064e  tMOVi8  	movs	r7, #0
+0x00000650  tMOVi8  	movs	r4, #0
+0x00000652  tMOVi8  	movs	r6, #0
+0x00000654  t2STRDi8  	strd	r3, r3, [r1]    [STORE]
+    -> 	strt	r3, [r1] [DIRECT]
+    -> 	strt	r3, [r1, #4] [DIRECT]
+0x00000658  tSTRi  	str	r3, [r1, #8]    [STORE]
+    -> 	strt	r3, [r1, #8] [DIRECT]
+0x0000065a  tHINT  	nop    [STORE]    [LOAD]
+0x0000065c  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000660  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000664  tADDrr  	adds	r5, r0, r3
+0x00000666  tLDRBi  	ldrb	r0, [r5, #13]    [LOAD]
+0x00000668  tLSLri  	lsls	r7, r7, #1
+0x0000066a  tSTRspi  	str	r0, [sp]    [STORE]
+    -> 	strt	r0, [sp] [DIRECT]
+0x0000066c  tLDRBi  	ldrb	r0, [r5, #16]    [LOAD]
+0x0000066e  t2LDRBi12  	ldrb.w	r10, [r5, #14]    [LOAD]
+0x00000672  t2LDRs  	ldr.w	r0, [lr, r0, lsl #2]    [LOAD]
+0x00000676  t2LDRBi12  	ldrb.w	r11, [r5, #15]    [LOAD]
+0x0000067a  t2TSTrr  	tst.w	r0, r12
+0x0000067e  t2IT  	it	ne
+0x00000680  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x00000682  tSTRi  	str	r7, [r1, #8]    [STORE]
+    -> 	strt	r7, [r1, #8] [DIRECT]
+0x00000684  t2ADDri  	add.w	r8, r3, #7
+0x00000688  tMOVi8  	movs	r2, #0
+0x0000068a  t2LDRBi12  	ldrb.w	r0, [r5, #32]    [LOAD]
+0x0000068e  t2CMPri  	cmp.w	r8, #24
+0x00000692  t2IT  	it	lo
+0x00000694  t2MVNi  	mvnlo	r2, #111    [IT SLOT 1/1]
+0x00000698  tADDhirr  	add	r2, lr
+0x0000069a  t2LDRs  	ldr.w	r0, [r2, r0, lsl #2]    [LOAD]
+0x0000069e  tMOVr  	mov	r2, r12
+0x000006a0  t2LSLri  	lsl.w	r4, r4, #1
+0x000006a4  t2IT  	it	lo
+0x000006a6  tMOVr  	movlo	r2, r9    [IT SLOT 1/1]
+0x000006a8  tTST  	tst	r0, r2
+0x000006aa  t2IT  	it	ne
+0x000006ac  tADDi8  	addne	r4, #1    [IT SLOT 1/1]
+0x000006ae  tSTRi  	str	r4, [r1, #4]    [STORE]
+    -> 	strt	r4, [r1, #4] [DIRECT]
+0x000006b0  t2LDRBi12  	ldrb.w	r0, [r5, #48]    [LOAD]
+0x000006b4  t2SUBri  	sub.w	r8, lr, #112
+0x000006b8  t2LDRs  	ldr.w	r0, [r8, r0, lsl #2]    [LOAD]
+0x000006bc  tLSLri  	lsls	r6, r6, #1
+0x000006be  t2TSTrr  	tst.w	r0, r9
+0x000006c2  t2IT  	it	ne
+0x000006c4  tADDi8  	addne	r6, #1    [IT SLOT 1/1]
+0x000006c6  tSTRi  	str	r6, [r1]    [STORE]
+    -> 	strt	r6, [r1] [DIRECT]
+0x000006c8  t2LDRs  	ldr.w	r0, [lr, r11, lsl #2]    [LOAD]
+0x000006cc  tLSLri  	lsls	r7, r7, #1
+0x000006ce  t2TSTrr  	tst.w	r0, r12
+0x000006d2  t2ADDri  	add.w	r2, r3, #6
+0x000006d6  t2IT  	it	ne
+0x000006d8  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x000006da  tSTRi  	str	r7, [r1, #8]    [STORE]
+    -> 	strt	r7, [r1, #8] [DIRECT]
+0x000006dc  tCMPi8  	cmp	r2, #24
+0x000006de  t2MOVi  	mov.w	r2, #0
+0x000006e2  tLDRBi  	ldrb	r0, [r5, #31]    [LOAD]
+0x000006e4  t2IT  	it	lo
+0x000006e6  t2MVNi  	mvnlo	r2, #111    [IT SLOT 1/1]
+0x000006ea  tADDhirr  	add	r2, lr
+0x000006ec  t2LDRs  	ldr.w	r0, [r2, r0, lsl #2]    [LOAD]
+0x000006f0  tMOVr  	mov	r2, r12
+0x000006f2  t2LSLri  	lsl.w	r4, r4, #1
+0x000006f6  t2IT  	it	lo
+0x000006f8  tMOVr  	movlo	r2, r9    [IT SLOT 1/1]
+0x000006fa  tTST  	tst	r0, r2
+0x000006fc  t2IT  	it	ne
+0x000006fe  tADDi8  	addne	r4, #1    [IT SLOT 1/1]
+0x00000700  tSTRi  	str	r4, [r1, #4]    [STORE]
+    -> 	strt	r4, [r1, #4] [DIRECT]
+0x00000702  t2LDRBi12  	ldrb.w	r0, [r5, #47]    [LOAD]
+0x00000706  tLSLri  	lsls	r6, r6, #1
+0x00000708  t2LDRs  	ldr.w	r0, [r8, r0, lsl #2]    [LOAD]
+0x0000070c  tLSLri  	lsls	r7, r7, #1
+0x0000070e  t2TSTrr  	tst.w	r0, r9
+0x00000712  t2IT  	it	ne
+0x00000714  tADDi8  	addne	r6, #1    [IT SLOT 1/1]
+0x00000716  tSTRi  	str	r6, [r1]    [STORE]
+    -> 	strt	r6, [r1] [DIRECT]
+0x00000718  t2LDRs  	ldr.w	r0, [lr, r10, lsl #2]    [LOAD]
+0x0000071c  tADDi3  	adds	r2, r3, #5
+0x0000071e  t2TSTrr  	tst.w	r0, r12
+0x00000722  t2IT  	it	ne
+0x00000724  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x00000726  tSTRi  	str	r7, [r1, #8]    [STORE]
+    -> 	strt	r7, [r1, #8] [DIRECT]
+0x00000728  tCMPi8  	cmp	r2, #24
+0x0000072a  t2MOVi  	mov.w	r2, #0
+0x0000072e  tLDRBi  	ldrb	r0, [r5, #30]    [LOAD]
+0x00000730  t2IT  	it	lo
+0x00000732  t2MVNi  	mvnlo	r2, #111    [IT SLOT 1/1]
+0x00000736  tADDhirr  	add	r2, lr
+0x00000738  t2LDRs  	ldr.w	r0, [r2, r0, lsl #2]    [LOAD]
+0x0000073c  tMOVr  	mov	r2, r12
+0x0000073e  t2LSLri  	lsl.w	r4, r4, #1
+0x00000742  t2IT  	it	lo
+0x00000744  tMOVr  	movlo	r2, r9    [IT SLOT 1/1]
+0x00000746  tTST  	tst	r0, r2
+0x00000748  t2IT  	it	ne
+0x0000074a  tADDi8  	addne	r4, #1    [IT SLOT 1/1]
+0x0000074c  tSTRi  	str	r4, [r1, #4]    [STORE]
+    -> 	strt	r4, [r1, #4] [DIRECT]
+0x0000074e  t2LDRBi12  	ldrb.w	r0, [r5, #46]    [LOAD]
+0x00000752  tLSLri  	lsls	r6, r6, #1
+0x00000754  t2LDRs  	ldr.w	r0, [r8, r0, lsl #2]    [LOAD]
+0x00000758  tLSLri  	lsls	r7, r7, #1
+0x0000075a  t2TSTrr  	tst.w	r0, r9
+0x0000075e  t2IT  	it	ne
+0x00000760  tADDi8  	addne	r6, #1    [IT SLOT 1/1]
+0x00000762  tLDRspi  	ldr	r0, [sp]    [LOAD]
+0x00000764  tSTRi  	str	r6, [r1]    [STORE]
+    -> 	strt	r6, [r1] [DIRECT]
+0x00000766  t2LDRs  	ldr.w	r0, [lr, r0, lsl #2]    [LOAD]
+0x0000076a  tADDi3  	adds	r2, r3, #4
+0x0000076c  t2TSTrr  	tst.w	r0, r12
+0x00000770  t2IT  	it	ne
+0x00000772  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x00000774  tSTRi  	str	r7, [r1, #8]    [STORE]
+    -> 	strt	r7, [r1, #8] [DIRECT]
+0x00000776  tCMPi8  	cmp	r2, #24
+0x00000778  t2MOVi  	mov.w	r2, #0
+0x0000077c  tLDRBi  	ldrb	r0, [r5, #29]    [LOAD]
+0x0000077e  t2IT  	it	lo
+0x00000780  t2MVNi  	mvnlo	r2, #111    [IT SLOT 1/1]
+0x00000784  tADDhirr  	add	r2, lr
+0x00000786  t2LDRs  	ldr.w	r0, [r2, r0, lsl #2]    [LOAD]
+0x0000078a  tMOVr  	mov	r2, r12
+0x0000078c  t2LSLri  	lsl.w	r4, r4, #1
+0x00000790  t2IT  	it	lo
+0x00000792  tMOVr  	movlo	r2, r9    [IT SLOT 1/1]
+0x00000794  tTST  	tst	r0, r2
+0x00000796  t2IT  	it	ne
+0x00000798  tADDi8  	addne	r4, #1    [IT SLOT 1/1]
+0x0000079a  tSTRi  	str	r4, [r1, #4]    [STORE]
+    -> 	strt	r4, [r1, #4] [DIRECT]
+0x0000079c  t2LDRBi12  	ldrb.w	r0, [r5, #45]    [LOAD]
+0x000007a0  tLSLri  	lsls	r6, r6, #1
+0x000007a2  t2LDRs  	ldr.w	r0, [r8, r0, lsl #2]    [LOAD]
+0x000007a6  tSUBi8  	subs	r3, #4
+0x000007a8  t2TSTrr  	tst.w	r0, r9
+0x000007ac  t2IT  	it	ne
+0x000007ae  tADDi8  	addne	r6, #1    [IT SLOT 1/1]
+0x000007b0  t2ADDri  	adds.w	r0, r3, #16
+0x000007b4  tSTRi  	str	r6, [r1]    [STORE]
+    -> 	strt	r6, [r1] [DIRECT]
+0x000007b6  t2Bcc  	bne.w	#-350    [BRANCH]    [TARGET: 0x0000065c]
+0x000007ba  tADDspi  	add	sp, #4
+0x000007bc  t2LDMIA_UPD  	pop.w	{r4, r5, r6, r7, r8, r9, r10, r11, pc}    [LOAD]
+0x000007c0  t2ANDri  	and	r0, r7, #1
+0x000007c4  tLDRi  	ldr	r6, [r3]    [LOAD]
+0x000007c6  t2ORRrs  	orr.w	r0, r7, r0, lsl #28
+0x000007ca  tLSRri  	lsrs	r0, r0, #2
+0x000007cc  t2ANDri  	and	r7, r7, #2
+0x000007d0  t2ANDri  	and	r5, r6, #1
+0x000007d4  t2ORRrs  	orr.w	r12, r0, r7, lsl #26
+0x000007d8  t2ANDri  	and	r7, r6, #2
+0x000007dc  t2ORRrs  	orr.w	r5, r6, r5, lsl #28
+0x000007e0  tLSLri  	lsls	r7, r7, #27
+0x000007e2  t2ORRrs  	orr.w	r7, r7, r5, lsr #1
+0x000007e6  t2STRi12  	str.w	r12, [r2]    [STORE]
+    -> 	strt	r12, [r2] [DIRECT]
+0x000007ea  tB  	b	#-434    [BRANCH]    [TARGET: 0x0000063c]
+0x000007ec  t2STMDB_UPD  	push.w	{r4, r5, r6, r7, r8, r9, r10, r11, lr}    [STORE]
+    -> [PENDING: Store form not supported yet]
+0x000007f0  tSUBspi  	sub	sp, #12
+0x000007f2  t2MOVi16  	movw	lr, #0    [LINKER RELOCATION]
+0x000007f6  t2MOVi  	mov.w	r9, #0
+0x000007fa  t2MOVTi16  	movt	lr, #0    [LINKER RELOCATION]
+0x000007fe  tMOVi8  	movs	r5, #0
+0x00000800  tMOVi8  	movs	r7, #0
+0x00000802  tMOVi8  	movs	r4, #0
+0x00000804  t2STRDi8  	strd	r3, r2, [sp]    [STORE]
+    -> 	strt	r3, [sp] [DIRECT]
+    -> 	strt	r2, [sp, #4] [DIRECT]
+0x00000808  tSTRspi  	str	r1, [sp, #8]    [STORE]
+    -> 	strt	r1, [sp, #8] [DIRECT]
+0x0000080a  tHINT  	nop    [STORE]    [LOAD]
+0x0000080c  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x00000810  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x00000814  t2ADDrr  	add.w	r6, r1, r9
+0x00000818  t2LDRDi8  	ldrd	r8, r1, [r6, #60]    [LOAD]
+0x0000081c  t2LDRi12  	ldr.w	r3, [r6, #192]    [LOAD]
+0x00000820  t2LDRs  	ldr.w	r11, [lr, r1, lsl #2]    [LOAD]
+0x00000824  t2LDRi12  	ldr.w	r1, [r6, #128]    [LOAD]
+0x00000828  t2LDRs  	ldr.w	r8, [lr, r8, lsl #2]    [LOAD]
+0x0000082c  t2LDRs  	ldr.w	r12, [lr, r1, lsl #2]    [LOAD]
+0x00000830  tLSLri  	lsls	r1, r5, #2
+0x00000832  tADDi8  	adds	r1, #2
+0x00000834  t2LDRDi8  	ldrd	r10, r2, [r6, #52]    [LOAD]
+0x00000838  t2LDRs  	ldr.w	r3, [lr, r3, lsl #2]    [LOAD]
+0x0000083c  t2TSTrr  	tst.w	r11, r0
+0x00000840  t2IT  	it	eq
+0x00000842  tLSLri  	lsleq	r1, r5, #2    [IT SLOT 1/1]
+0x00000844  tLSLri  	lsls	r5, r7, #2
+0x00000846  t2TSTrr  	tst.w	r8, r0
+0x0000084a  t2IT  	it	ne
+0x0000084c  tADDi8  	addne	r1, #1    [IT SLOT 1/1]
+0x0000084e  t2ADDri  	add.w	r8, r5, #2
+0x00000852  tLDRi  	ldr	r5, [r6, #124]    [LOAD]
+0x00000854  t2TSTrr  	tst.w	r12, r0
+0x00000858  t2LDRs  	ldr.w	r5, [lr, r5, lsl #2]    [LOAD]
+0x0000085c  t2IT  	it	eq
+0x0000085e  t2LSLri  	lsleq.w	r8, r7, #2    [IT SLOT 1/1]
+0x00000862  tLSLri  	lsls	r7, r4, #2
+0x00000864  tTST  	tst	r5, r0
+0x00000866  t2IT  	it	ne
+0x00000868  t2ADDri  	addne.w	r8, r8, #1    [IT SLOT 1/1]
+0x0000086c  t2ADDri  	add.w	r11, r7, #2
+0x00000870  t2LDRi12  	ldr.w	r7, [r6, #188]    [LOAD]
+0x00000874  tTST  	tst	r3, r0
+0x00000876  t2LDRs  	ldr.w	r3, [lr, r7, lsl #2]    [LOAD]
+0x0000087a  t2IT  	it	eq
+0x0000087c  t2LSLri  	lsleq.w	r11, r4, #2    [IT SLOT 1/1]
+0x00000880  tTST  	tst	r3, r0
+0x00000882  t2IT  	it	ne
+0x00000884  t2ADDri  	addne.w	r11, r11, #1    [IT SLOT 1/1]
+0x00000888  t2LDRs  	ldr.w	r3, [lr, r2, lsl #2]    [LOAD]
+0x0000088c  tLDRi  	ldr	r2, [r6, #120]    [LOAD]
+0x0000088e  t2LDRi12  	ldr.w	r7, [r6, #184]    [LOAD]
+0x00000892  t2LDRs  	ldr.w	r4, [lr, r2, lsl #2]    [LOAD]
+0x00000896  t2LDRs  	ldr.w	r2, [lr, r7, lsl #2]    [LOAD]
+0x0000089a  tLSLri  	lsls	r7, r1, #2
+0x0000089c  tADDi3  	adds	r5, r7, #2
+0x0000089e  tTST  	tst	r3, r0
+0x000008a0  t2LDRs  	ldr.w	r3, [lr, r10, lsl #2]    [LOAD]
+0x000008a4  t2IT  	it	eq
+0x000008a6  tLSLri  	lsleq	r5, r1, #2    [IT SLOT 1/1]
+0x000008a8  t2LSLri  	lsl.w	r1, r8, #2
+0x000008ac  tTST  	tst	r3, r0
+0x000008ae  t2IT  	it	ne
+0x000008b0  tADDi8  	addne	r5, #1    [IT SLOT 1/1]
+0x000008b2  tADDi3  	adds	r7, r1, #2
+0x000008b4  tLDRi  	ldr	r1, [r6, #116]    [LOAD]
+0x000008b6  tTST  	tst	r4, r0
+0x000008b8  t2LDRs  	ldr.w	r1, [lr, r1, lsl #2]    [LOAD]
+0x000008bc  t2IT  	it	eq
+0x000008be  t2LSLri  	lsleq.w	r7, r8, #2    [IT SLOT 1/1]
+0x000008c2  tTST  	tst	r1, r0
+0x000008c4  t2LSLri  	lsl.w	r1, r11, #2
+0x000008c8  t2IT  	it	ne
+0x000008ca  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x000008cc  tADDi3  	adds	r4, r1, #2
+0x000008ce  t2LDRi12  	ldr.w	r1, [r6, #180]    [LOAD]
+0x000008d2  tTST  	tst	r2, r0
+0x000008d4  t2LDRs  	ldr.w	r1, [lr, r1, lsl #2]    [LOAD]
+0x000008d8  t2IT  	it	eq
+0x000008da  t2LSLri  	lsleq.w	r4, r11, #2    [IT SLOT 1/1]
+0x000008de  tTST  	tst	r1, r0
+0x000008e0  t2SUBri  	sub.w	r9, r9, #16
+0x000008e4  t2IT  	it	ne
+0x000008e6  tADDi8  	addne	r4, #1    [IT SLOT 1/1]
+0x000008e8  t2ADDri  	adds.w	r1, r9, #64
+0x000008ec  tBcc  	bne	#-228    [BRANCH]    [TARGET: 0x0000080c]
+0x000008ee  tLDRspi  	ldr	r1, [sp, #4]    [LOAD]
+0x000008f0  tLDRspi  	ldr	r0, [sp]    [LOAD]
+0x000008f2  t2EORrr  	eor.w	r6, r7, r1
+0x000008f6  tLDRspi  	ldr	r1, [sp, #8]    [LOAD]
+0x000008f8  tLSRri  	lsrs	r2, r6, #8
+0x000008fa  tEOR  	eors	r1, r4
+0x000008fc  tEOR  	eors	r0, r5
+0x000008fe  t2ADDrs  	add.w	r5, r2, r1, lsl #8
+0x00000902  t2MOVi  	mov.w	r8, #8
+0x00000906  t2ANDrs  	and.w	r3, r8, r5, lsr #16
+0x0000090a  t2MOVi  	mov.w	r12, #4
+0x0000090e  t2MOVi16  	movw	r9, #0    [LINKER RELOCATION]
+0x00000912  t2ANDrs  	and.w	r4, r12, r5, lsr #18
+0x00000916  t2ADDrs  	add.w	r3, r3, r3, lsl #3
+0x0000091a  t2MOVTi16  	movt	r9, #0    [LINKER RELOCATION]
+0x0000091e  tMOVi8  	movs	r1, #2
+0x00000920  t2ADDrs  	add.w	r3, r9, r3, lsl #2
+0x00000924  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000928  t2ADDrs  	add.w	r3, r3, r4, lsl #2
+0x0000092c  t2ANDrs  	and.w	r4, r1, r5, lsr #20
+0x00000930  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000934  t2ADDrs  	add.w	r3, r3, r4, lsl #2
+0x00000938  t2UBFX  	ubfx	r4, r5, #22, #1
+0x0000093c  t2ANDrs  	and.w	r2, r1, r5, lsr #17
+0x00000940  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000944  t2UBFX  	ubfx	r7, r5, #23, #1
+0x00000948  t2ADDrs  	add.w	r3, r3, r4, lsl #2
+0x0000094c  t2ADDrs  	add.w	r2, r2, r2, lsl #3
+0x00000950  t2ANDrs  	and.w	r4, r8, r5, lsr #10
+0x00000954  tADDhirr  	add	r2, r3
+0x00000956  t2ADDrs  	add.w	r3, r7, r7, lsl #3
+0x0000095a  t2ANDrs  	and.w	r7, r12, r5, lsr #12
+0x0000095e  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000962  t2ADDrs  	add.w	r4, r9, r4, lsl #2
+0x00000966  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x0000096a  t2ADDrs  	add.w	r4, r4, r7, lsl #2
+0x0000096e  t2ANDrs  	and.w	r7, r1, r5, lsr #14
+0x00000972  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x00000976  t2ADDrs  	add.w	r4, r4, r7, lsl #2
+0x0000097a  t2UBFX  	ubfx	r7, r5, #16, #1
+0x0000097e  tADDhirr  	add	r2, r3
+0x00000980  t2ANDrs  	and.w	r3, r1, r5, lsr #11
+0x00000984  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x00000988  t2ADDrs  	add.w	r4, r4, r7, lsl #2
+0x0000098c  t2UBFX  	ubfx	r7, r5, #17, #1
+0x00000990  t2ADDrs  	add.w	r3, r3, r3, lsl #3
+0x00000994  tADDhirr  	add	r3, r4
+0x00000996  t2ADDrs  	add.w	r4, r7, r7, lsl #3
+0x0000099a  tADDhirr  	add	r3, r4
+0x0000099c  t2ANDrs  	and.w	r4, r8, r5, lsr #4
+0x000009a0  t2ANDrs  	and.w	r7, r12, r5, lsr #6
+0x000009a4  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x000009a8  t2ADDrs  	add.w	r4, r9, r4, lsl #2
+0x000009ac  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x000009b0  t2ADDrs  	add.w	r4, r4, r7, lsl #2
+0x000009b4  t2ANDrs  	and.w	r7, r1, r5, lsr #8
+0x000009b8  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x000009bc  t2ADDrs  	add.w	r4, r4, r7, lsl #2
+0x000009c0  t2UBFX  	ubfx	r7, r5, #10, #1
+0x000009c4  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x000009c8  t2ADDrs  	add.w	r4, r4, r7, lsl #2
+0x000009cc  t2ANDrs  	and.w	r7, r1, r5, lsr #5
+0x000009d0  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x000009d4  t2UBFX  	ubfx	r5, r5, #11, #1
+0x000009d8  tADDhirr  	add	r4, r7
+0x000009da  t2ADDrs  	add.w	r5, r5, r5, lsl #3
+0x000009de  tLDRBi  	ldrb	r2, [r2, #8]    [LOAD]
+0x000009e0  tADDhirr  	add	r4, r5
+0x000009e2  t2MOVi16  	movw	r5, #0    [LINKER RELOCATION]
+0x000009e6  t2MOVTi16  	movt	r5, #0    [LINKER RELOCATION]
+0x000009ea  tLDRBi  	ldrb	r3, [r3, #7]    [LOAD]
+0x000009ec  tLDRBr  	ldrb	r2, [r5, r2]    [LOAD]
+0x000009ee  tLDRBi  	ldrb	r4, [r4, #6]    [LOAD]
+0x000009f0  tLDRBr  	ldrb	r3, [r5, r3]    [LOAD]
+0x000009f2  tLSLri  	lsls	r2, r2, #8
+0x000009f4  tLDRBr  	ldrb	r4, [r5, r4]    [LOAD]
+0x000009f6  t2ORRrs  	orr.w	r2, r2, r3, lsl #4
+0x000009fa  t2ANDrs  	and.w	r3, r8, r6, lsr #6
+0x000009fe  tORR  	orrs	r2, r4
+0x00000a00  t2ANDrs  	and.w	r4, r12, r6, lsr #8
+0x00000a04  t2ADDrs  	add.w	r3, r3, r3, lsl #3
+0x00000a08  t2ADDrs  	add.w	r3, r9, r3, lsl #2
+0x00000a0c  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000a10  t2ADDrs  	add.w	r3, r3, r4, lsl #2
+0x00000a14  t2ANDrs  	and.w	r4, r1, r6, lsr #10
+0x00000a18  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000a1c  t2ADDrs  	add.w	r3, r3, r4, lsl #2
+0x00000a20  t2UBFX  	ubfx	r4, r6, #12, #1
+0x00000a24  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000a28  t2ADDrs  	add.w	r3, r3, r4, lsl #2
+0x00000a2c  t2ANDrs  	and.w	r4, r1, r6, lsr #7
+0x00000a30  t2ADDrs  	add.w	r7, r0, r6, lsl #16
+0x00000a34  t2UBFX  	ubfx	r6, r6, #13, #1
+0x00000a38  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000a3c  tADDhirr  	add	r3, r4
+0x00000a3e  t2ADDrs  	add.w	r4, r6, r6, lsl #3
+0x00000a42  tADDhirr  	add	r3, r4
+0x00000a44  t2ANDrs  	and.w	r4, r8, r7, lsr #16
+0x00000a48  t2ANDrs  	and.w	r6, r12, r7, lsr #18
+0x00000a4c  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000a50  t2ADDrs  	add.w	r4, r9, r4, lsl #2
+0x00000a54  t2ADDrs  	add.w	r6, r6, r6, lsl #3
+0x00000a58  t2ADDrs  	add.w	r4, r4, r6, lsl #2
+0x00000a5c  t2ANDrs  	and.w	r6, r1, r7, lsr #20
+0x00000a60  t2ADDrs  	add.w	r6, r6, r6, lsl #3
+0x00000a64  t2ADDrs  	add.w	r4, r4, r6, lsl #2
+0x00000a68  t2UBFX  	ubfx	r6, r7, #22, #1
+0x00000a6c  t2ADDrs  	add.w	r6, r6, r6, lsl #3
+0x00000a70  t2ADDrs  	add.w	r4, r4, r6, lsl #2
+0x00000a74  t2ANDrs  	and.w	r6, r1, r7, lsr #17
+0x00000a78  t2ADDrs  	add.w	r6, r6, r6, lsl #3
+0x00000a7c  tADDhirr  	add	r4, r6
+0x00000a7e  t2UBFX  	ubfx	r6, r7, #23, #1
+0x00000a82  t2ADDrs  	add.w	r6, r6, r6, lsl #3
+0x00000a86  tLDRBi  	ldrb	r3, [r3, #5]    [LOAD]
+0x00000a88  tADDhirr  	add	r4, r6
+0x00000a8a  tLDRBi  	ldrb	r4, [r4, #4]    [LOAD]
+0x00000a8c  tLDRBr  	ldrb	r3, [r5, r3]    [LOAD]
+0x00000a8e  tLSLri  	lsls	r2, r2, #8
+0x00000a90  tLDRBr  	ldrb	r4, [r5, r4]    [LOAD]
+0x00000a92  t2ORRrs  	orr.w	r2, r2, r3, lsl #4
+0x00000a96  t2ANDrs  	and.w	r3, r8, r7, lsr #10
+0x00000a9a  tORR  	orrs	r2, r4
+0x00000a9c  t2ANDrs  	and.w	r4, r12, r7, lsr #12
+0x00000aa0  t2ADDrs  	add.w	r3, r3, r3, lsl #3
+0x00000aa4  t2ADDrs  	add.w	r3, r9, r3, lsl #2
+0x00000aa8  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000aac  t2ADDrs  	add.w	r3, r3, r4, lsl #2
+0x00000ab0  t2ANDrs  	and.w	r4, r1, r0, lsr #14
+0x00000ab4  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000ab8  t2ADDrs  	add.w	r3, r3, r4, lsl #2
+0x00000abc  t2UBFX  	ubfx	r4, r7, #16, #1
+0x00000ac0  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000ac4  t2ADDrs  	add.w	r3, r3, r4, lsl #2
+0x00000ac8  t2ANDrs  	and.w	r4, r1, r7, lsr #11
+0x00000acc  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000ad0  tADDhirr  	add	r3, r4
+0x00000ad2  t2UBFX  	ubfx	r4, r7, #17, #1
+0x00000ad6  t2ADDrs  	add.w	r4, r4, r4, lsl #3
+0x00000ada  tADDhirr  	add	r3, r4
+0x00000adc  t2ANDrs  	and.w	r4, r8, r0, lsr #4
+0x00000ae0  t2ANDrs  	and.w	r7, r12, r0, lsr #6
+0x00000ae4  t2ADDrs  	add.w	r6, r4, r4, lsl #3
+0x00000ae8  t2ADDrs  	add.w	r6, r9, r6, lsl #2
+0x00000aec  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x00000af0  t2ADDrs  	add.w	r7, r6, r7, lsl #2
+0x00000af4  t2ANDrs  	and.w	r6, r1, r0, lsr #8
+0x00000af8  t2ADDrs  	add.w	r6, r6, r6, lsl #3
+0x00000afc  t2ADDrs  	add.w	r7, r7, r6, lsl #2
+0x00000b00  t2UBFX  	ubfx	r6, r0, #10, #1
+0x00000b04  tLDRBi  	ldrb	r3, [r3, #3]    [LOAD]
+0x00000b06  t2ADDrs  	add.w	r6, r6, r6, lsl #3
+0x00000b0a  t2ADDrs  	add.w	r7, r7, r6, lsl #2
+0x00000b0e  t2ANDrs  	and.w	r6, r1, r0, lsr #5
+0x00000b12  t2ADDrs  	add.w	r6, r6, r6, lsl #3
+0x00000b16  tLDRBr  	ldrb	r3, [r5, r3]    [LOAD]
+0x00000b18  tADDhirr  	add	r7, r6
+0x00000b1a  t2UBFX  	ubfx	r6, r0, #11, #1
+0x00000b1e  tLSLri  	lsls	r2, r2, #8
+0x00000b20  t2ADDrs  	add.w	r6, r6, r6, lsl #3
+0x00000b24  t2ORRrs  	orr.w	r2, r2, r3, lsl #4
+0x00000b28  t2ANDrs  	and.w	r3, r8, r0, lsl #2
+0x00000b2c  tADDrr  	adds	r4, r7, r6
+0x00000b2e  t2ADDrs  	add.w	r3, r3, r3, lsl #3
+0x00000b32  t2ANDri  	and	r7, r0, #4
+0x00000b36  t2ADDrs  	add.w	r3, r9, r3, lsl #2
+0x00000b3a  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x00000b3e  t2ADDrs  	add.w	r3, r3, r7, lsl #2
+0x00000b42  t2ANDrs  	and.w	r7, r1, r0, lsr #2
+0x00000b46  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x00000b4a  t2ADDrs  	add.w	r3, r3, r7, lsl #2
+0x00000b4e  t2UBFX  	ubfx	r7, r0, #4, #1
+0x00000b52  t2ADDrs  	add.w	r7, r7, r7, lsl #3
+0x00000b56  t2ANDrs  	and.w	r1, r1, r0, lsl #1
+0x00000b5a  t2ADDrs  	add.w	r3, r3, r7, lsl #2
+0x00000b5e  t2ADDrs  	add.w	r1, r1, r1, lsl #3
+0x00000b62  t2UBFX  	ubfx	r0, r0, #5, #1
+0x00000b66  tADDhirr  	add	r1, r3
+0x00000b68  t2ADDrs  	add.w	r0, r0, r0, lsl #3
+0x00000b6c  tADDhirr  	add	r0, r1
+0x00000b6e  tLDRBi  	ldrb	r1, [r4, #2]    [LOAD]
+0x00000b70  tLDRBi  	ldrb	r0, [r0, #1]    [LOAD]
+0x00000b72  tLDRBr  	ldrb	r1, [r5, r1]    [LOAD]
+0x00000b74  tLDRBr  	ldrb	r0, [r5, r0]    [LOAD]
+0x00000b76  tORR  	orrs	r1, r2
+0x00000b78  tLDRspi  	ldr	r2, [sp, #48]    [LOAD]
+0x00000b7a  t2MOVi16  	movw	r12, #0    [LINKER RELOCATION]
+0x00000b7e  t2ORRrs  	orr.w	r0, r0, r1, lsl #4
+0x00000b82  tMOVi8  	movs	r1, #0
+0x00000b84  t2MOVTi16  	movt	r12, #0    [LINKER RELOCATION]
+0x00000b88  tMOVi8  	movs	r4, #0
+0x00000b8a  tSTRi  	str	r1, [r2]    [STORE]
+    -> 	strt	r1, [r2] [DIRECT]
+0x00000b8c  t2ADDrr  	add.w	r3, r12, r1
+0x00000b90  t2LDRi12  	ldr.w	r7, [r3, #128]    [LOAD]
+0x00000b94  tLSLri  	lsls	r6, r4, #1
+0x00000b96  t2LDRs  	ldr.w	r7, [lr, r7, lsl #2]    [LOAD]
+0x00000b9a  tSUBi8  	subs	r1, #32
+0x00000b9c  tTST  	tst	r7, r0
+0x00000b9e  t2IT  	it	ne
+0x00000ba0  tADDi8  	addne	r6, #1    [IT SLOT 1/1]
+0x00000ba2  tLDRi  	ldr	r7, [r3, #124]    [LOAD]
+0x00000ba4  tSTRi  	str	r6, [r2]    [STORE]
+    -> 	strt	r6, [r2] [DIRECT]
+0x00000ba6  t2LDRs  	ldr.w	r7, [lr, r7, lsl #2]    [LOAD]
+0x00000baa  tLSLri  	lsls	r6, r6, #1
+0x00000bac  tTST  	tst	r7, r0
+0x00000bae  t2IT  	it	ne
+0x00000bb0  tADDi8  	addne	r6, #1    [IT SLOT 1/1]
+0x00000bb2  tLDRi  	ldr	r7, [r3, #120]    [LOAD]
+0x00000bb4  tSTRi  	str	r6, [r2]    [STORE]
+    -> 	strt	r6, [r2] [DIRECT]
+0x00000bb6  t2LDRs  	ldr.w	r7, [lr, r7, lsl #2]    [LOAD]
+0x00000bba  tLSLri  	lsls	r6, r6, #1
+0x00000bbc  tTST  	tst	r7, r0
+0x00000bbe  t2IT  	it	ne
+0x00000bc0  tADDi8  	addne	r6, #1    [IT SLOT 1/1]
+0x00000bc2  tLDRi  	ldr	r7, [r3, #116]    [LOAD]
+0x00000bc4  tSTRi  	str	r6, [r2]    [STORE]
+    -> 	strt	r6, [r2] [DIRECT]
+0x00000bc6  t2LDRs  	ldr.w	r7, [lr, r7, lsl #2]    [LOAD]
+0x00000bca  tLSLri  	lsls	r6, r6, #1
+0x00000bcc  tTST  	tst	r7, r0
+0x00000bce  t2IT  	it	ne
+0x00000bd0  tADDi8  	addne	r6, #1    [IT SLOT 1/1]
+0x00000bd2  tLDRi  	ldr	r5, [r3, #112]    [LOAD]
+0x00000bd4  tSTRi  	str	r6, [r2]    [STORE]
+    -> 	strt	r6, [r2] [DIRECT]
+0x00000bd6  t2LDRs  	ldr.w	r5, [lr, r5, lsl #2]    [LOAD]
+0x00000bda  tLSLri  	lsls	r7, r6, #1
+0x00000bdc  t2LDRDi8  	ldrd	r6, r4, [r3, #100]    [LOAD]
+0x00000be0  tLDRi  	ldr	r3, [r3, #108]    [LOAD]
+0x00000be2  tTST  	tst	r5, r0
+0x00000be4  t2IT  	it	ne
+0x00000be6  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x00000be8  tSTRi  	str	r7, [r2]    [STORE]
+    -> 	strt	r7, [r2] [DIRECT]
+0x00000bea  t2LDRs  	ldr.w	r3, [lr, r3, lsl #2]    [LOAD]
+0x00000bee  tLSLri  	lsls	r7, r7, #1
+0x00000bf0  tTST  	tst	r3, r0
+0x00000bf2  t2IT  	it	ne
+0x00000bf4  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x00000bf6  tSTRi  	str	r7, [r2]    [STORE]
+    -> 	strt	r7, [r2] [DIRECT]
+0x00000bf8  t2LDRs  	ldr.w	r3, [lr, r4, lsl #2]    [LOAD]
+0x00000bfc  tLSLri  	lsls	r7, r7, #1
+0x00000bfe  tTST  	tst	r3, r0
+0x00000c00  t2IT  	it	ne
+0x00000c02  tADDi8  	addne	r7, #1    [IT SLOT 1/1]
+0x00000c04  tSTRi  	str	r7, [r2]    [STORE]
+    -> 	strt	r7, [r2] [DIRECT]
+0x00000c06  t2LDRs  	ldr.w	r3, [lr, r6, lsl #2]    [LOAD]
+0x00000c0a  tLSLri  	lsls	r4, r7, #1
+0x00000c0c  tTST  	tst	r3, r0
+0x00000c0e  t2IT  	it	ne
+0x00000c10  tADDi8  	addne	r4, #1    [IT SLOT 1/1]
+0x00000c12  t2ADDri  	adds.w	r3, r1, #128
+0x00000c16  tSTRi  	str	r4, [r2]    [STORE]
+    -> 	strt	r4, [r2] [DIRECT]
+0x00000c18  tBcc  	bne	#-144    [BRANCH]    [TARGET: 0x00000b8c]
+0x00000c1a  tADDspi  	add	sp, #12
+0x00000c1c  t2LDMIA_UPD  	pop.w	{r4, r5, r6, r7, r8, r9, r10, r11, pc}    [LOAD]
+0x00000c20  tPUSH  	push	{r4, lr}    [STORE]
+    -> [PENDING: Store form not supported yet]
+0x00000c22  tSUBspi  	sub	sp, #16
+0x00000c24  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x00000c28  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x00000c2c  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000c30  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000c34  t2LDRi12  	ldr.w	r12, [r1]    [LOAD]
+0x00000c38  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x00000c3c  tLDRBi  	ldrb	r0, [r0]    [LOAD]
+0x00000c3e  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x00000c42  t2MOVi16  	movw	r2, #0    [LINKER RELOCATION]
+0x00000c46  tLDRBi  	ldrb	r1, [r1]    [LOAD]
+0x00000c48  t2MOVTi16  	movt	r2, #0    [LINKER RELOCATION]
+0x00000c4c  t2MOVi16  	movw	r3, #0    [LINKER RELOCATION]
+0x00000c50  tCMPi8  	cmp	r0, #0
+0x00000c52  t2IT  	it	ne
+0x00000c54  tMOVi8  	movne	r0, #35    [IT SLOT 1/1]
+0x00000c56  tLDRBi  	ldrb	r2, [r2]    [LOAD]
+0x00000c58  t2MOVTi16  	movt	r3, #0    [LINKER RELOCATION]
+0x00000c5c  tCMPi8  	cmp	r1, #0
+0x00000c5e  t2IT  	it	ne
+0x00000c60  tMOVi8  	movne	r1, #26    [IT SLOT 1/1]
+0x00000c62  tLDRBi  	ldrb	r3, [r3]    [LOAD]
+0x00000c64  t2MOVi16  	movw	r4, #0    [LINKER RELOCATION]
+0x00000c68  tCMPi8  	cmp	r2, #0
+0x00000c6a  t2MOVi16  	movw	lr, #0    [LINKER RELOCATION]
+0x00000c6e  t2MOVTi16  	movt	r4, #0    [LINKER RELOCATION]
+0x00000c72  t2IT  	it	ne
+0x00000c74  tMOVi8  	movne	r2, #2    [IT SLOT 1/1]
+0x00000c76  tCMPi8  	cmp	r3, #0
+0x00000c78  t2IT  	it	ne
+0x00000c7a  tMOVi8  	movne	r3, #16    [IT SLOT 1/1]
+0x00000c7c  t2MOVTi16  	movt	lr, #0    [LINKER RELOCATION]
+0x00000c80  t2STMIA  	stm.w	sp, {r4, r12, lr}    [STORE]
+    -> [PENDING: Store form not supported yet]
+0x00000c84  tBL  	bl	#-4    [CALL]    [LINKER RELOCATION]
+0x00000c88  tMOVi8  	movs	r0, #0
+0x00000c8a  tADDspi  	add	sp, #16
+0x00000c8c  tPOP  	pop	{r4, pc}    [LOAD]
+0x00000c8e  tHINT  	nop    [STORE]    [LOAD]
+0x00000c90  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000c94  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000c98  tMOVi8  	movs	r1, #1
+0x00000c9a  tSTRBi  	strb	r1, [r0]    [STORE]
+    -> 	strbt	r1, [r0] [DIRECT]
+0x00000c9c  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000ca0  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000ca4  tSTRBi  	strb	r1, [r0]    [STORE]
+    -> 	strbt	r1, [r0] [DIRECT]
+0x00000ca6  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000caa  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000cae  tSTRBi  	strb	r1, [r0]    [STORE]
+    -> 	strbt	r1, [r0] [DIRECT]
+0x00000cb0  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000cb4  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000cb8  tSTRBi  	strb	r1, [r0]    [STORE]
+    -> 	strbt	r1, [r0] [DIRECT]
+0x00000cba  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000cbe  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000cc2  tLDRi  	ldr	r0, [r0]    [LOAD]
+0x00000cc4  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x00000cc8  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x00000ccc  tSTRi  	str	r0, [r1]    [STORE]
+    -> 	strt	r0, [r1] [DIRECT]
+0x00000cce  t2MOVi16  	movw	r1, #0    [LINKER RELOCATION]
+0x00000cd2  t2MOVTi16  	movt	r1, #0    [LINKER RELOCATION]
+0x00000cd6  tSTRi  	str	r0, [r1]    [STORE]
+    -> 	strt	r0, [r1] [DIRECT]
+0x00000cd8  tBX  	bx	lr    [BRANCH]
+0x00000cda  tHINT  	nop    [STORE]    [LOAD]
+0x00000cdc  t2MOVi16  	movw	r0, #0    [LINKER RELOCATION]
+0x00000ce0  t2MOVTi16  	movt	r0, #0    [LINKER RELOCATION]
+0x00000ce4  t2LDRDi8  	ldrd	r0, r1, [r0]    [LOAD]
+0x00000ce8  t2MOVi16  	movw	r2, #6325
+0x00000cec  t2MOVTi16  	movt	r2, #37988
+0x00000cf0  tEOR  	eors	r0, r2
+0x00000cf2  t2MOVi16  	movw	r2, #3908
+0x00000cf6  t2MOVTi16  	movt	r2, #27565
+0x00000cfa  tEOR  	eors	r1, r2
+0x00000cfc  tORR  	orrs	r0, r1
+0x00000cfe  t2CLZ  	clz	r0, r0
+0x00000d02  tLSRri  	lsrs	r0, r0, #5
+0x00000d04  tBX  	bx	lr    [BRANCH]
+Branch: 0x00000022 -> 0x00000022
+Target: 0x000000f2 -> 0x0000011e
+Branch: 0x000000f8 -> 0x00000124
+Target: 0x000002c0 -> 0x000002f2
+Branch: 0x00000274 -> 0x000002a0
+Target: 0x0000010c -> 0x00000138
+Branch: 0x000002be -> 0x000002ee
+Target: 0x000002a4 -> 0x000002d4
+Branch: 0x00000408 -> 0x0000043a
+Target: 0x000002cc -> 0x000002fe
+Branch: 0x00000458 -> 0x0000048a
+Target: 0x00000420 -> 0x00000452
+Branch: 0x000005c4 -> 0x0000060c
+Target: 0x00000478 -> 0x000004b0
+Branch: 0x0000060a -> 0x00000652
+Target: 0x000007c0 -> 0x00000828
+Branch: 0x0000061e -> 0x00000666
+Target: 0x000007c0 -> 0x00000828
+Branch: 0x000007b6 -> 0x0000081e
+Target: 0x0000065c -> 0x000006aa
+Branch: 0x000007ea -> 0x00000852
+Target: 0x0000063c -> 0x00000684
+Branch: 0x000008ec -> 0x0000095c
+Target: 0x0000080c -> 0x0000087c
+Branch: 0x00000c18 -> 0x00000c9c
+Target: 0x00000b8c -> 0x00000c00
+0x00000022  	bne.w	#248    [ 40 f0 7c 80 ]
+0x00000028  	strbt	r7, [r0]    [ 00 f8 00 7e ]
+0x0000003e  	strt	r7, [r11, #4]    [ 4b f8 04 7e ]
+0x00000042  	strt	r0, [r11, #8]    [ 4b f8 08 0e ]
+0x00000046  	strt	r6, [r11, #12]    [ 4b f8 0c 6e ]
+0x0000004a  	strt	r5, [r11, #16]    [ 4b f8 10 5e ]
+0x0000004e  	strt	r4, [r11, #20]    [ 4b f8 14 4e ]
+0x00000052  	strt	r1, [r11, #24]    [ 4b f8 18 1e ]
+0x00000056  	strt	lr, [r11, #28]    [ 4b f8 1c ee ]
+0x0000005a  	strt	r8, [r11, #32]    [ 4b f8 20 8e ]
+0x0000007e  	strt	r0, [r11, #36]    [ 4b f8 24 0e ]
+0x00000082  	strt	r1, [r11, #40]    [ 4b f8 28 1e ]
+0x00000086  	strt	r7, [r11, #44]    [ 4b f8 2c 7e ]
+0x0000008a  	strt	r6, [r11, #48]    [ 4b f8 30 6e ]
+0x0000008e  	strt	r5, [r11, #52]    [ 4b f8 34 5e ]
+0x00000092  	strt	r4, [r11, #56]    [ 4b f8 38 4e ]
+0x00000096  	strt	lr, [r11, #60]    [ 4b f8 3c ee ]
+0x0000009a  	strt	r8, [r11, #64]    [ 4b f8 40 8e ]
+0x000000be  	strt	r0, [r11, #68]    [ 4b f8 44 0e ]
+0x000000c2  	strt	r1, [r11, #72]    [ 4b f8 48 1e ]
+0x000000c6  	strt	r7, [r11, #76]    [ 4b f8 4c 7e ]
+0x000000ca  	strt	r6, [r11, #80]    [ 4b f8 50 6e ]
+0x000000ce  	strt	r5, [r11, #84]    [ 4b f8 54 5e ]
+0x000000d2  	strt	r4, [r11, #88]    [ 4b f8 58 4e ]
+0x000000d6  	strt	lr, [r11, #92]    [ 4b f8 5c ee ]
+0x000000da  	strt	r8, [r11, #96]    [ 4b f8 60 8e ]
+0x000000fe  	strt	r0, [r11, #100]    [ 4b f8 64 0e ]
+0x00000102  	strt	r1, [r11, #104]    [ 4b f8 68 1e ]
+0x00000106  	strt	r7, [r11, #108]    [ 4b f8 6c 7e ]
+0x0000010a  	strt	r6, [r11, #112]    [ 4b f8 70 6e ]
+0x0000010e  	strt	r5, [r11, #116]    [ 4b f8 74 5e ]
+0x00000112  	strt	r4, [r11, #120]    [ 4b f8 78 4e ]
+0x00000116  	strt	lr, [r11, #124]    [ 4b f8 7c ee ]
+0x0000011a  	strt	r8, [r11, #128]    [ 4b f8 80 8e ]
+0x00000124  	beq.w	#458    [ 00 f0 e5 80 ]
+0x00000130  	strt	r10, [sp, #8]    [ 4d f8 08 ae ]
+0x00000134  	strt	r8, [r12]    [ 4c f8 00 8e ]
+0x000002a0  	bne.w	#-364    [ 7f f4 4a af ]
+0x000002ac  	strt	r1, [r0]    [ 40 f8 00 1e ]
+0x000002b8  	strt	r7, [r0]    [ 40 f8 00 7e ]
+0x000002ee  	bne.w	#-30    [ 7f f4 f1 af ]
+0x0000043a  	bne.w	#-320    [ 7f f4 60 af ]
+0x00000472  	strt	r9, [sp]    [ 4d f8 00 9e ]
+0x00000486  	strt	r12, [sp, #24]    [ 4d f8 18 ce ]
+0x0000048a  	bne.w	#-60    [ 7f f4 e2 af ]
+0x000004a8  	strt	r10, [r0]    [ 40 f8 00 ae ]
+0x000004ac  	strt	r10, [r0, #4]    [ 40 f8 04 ae ]
+0x000004e2  	strt	r5, [r0, #4]    [ 40 f8 04 5e ]
+0x0000050e  	strt	r1, [r0]    [ 40 f8 00 1e ]
+0x00000532  	strt	r0, [r2, #4]    [ 42 f8 04 0e ]
+0x0000055c  	strt	r1, [r2]    [ 42 f8 00 1e ]
+0x00000584  	strt	r0, [r2, #4]    [ 42 f8 04 0e ]
+0x000005b4  	strt	r2, [r1]    [ 41 f8 00 2e ]
+0x000005d6  	strt	r7, [r0, #4]    [ 40 f8 04 7e ]
+0x00000608  	strt	r4, [r0]    [ 40 f8 00 4e ]
+0x0000060c  	bne.w	#-352    [ 7f f4 50 af ]
+0x00000652  	bhi.w	#466    [ 00 f2 e9 80 ]
+0x00000666  	beq.w	#446    [ 00 f0 df 80 ]
+0x00000678  	strt	r12, [r2]    [ 42 f8 00 ce ]
+0x0000068c  	strt	r9, [r3]    [ 43 f8 00 9e ]
+0x0000069c  	strt	r3, [r1]    [ 41 f8 00 3e ]
+0x000006a0  	strt	r3, [r1, #4]    [ 41 f8 04 3e ]
+0x000006a4  	strt	r3, [r1, #8]    [ 41 f8 08 3e ]
+0x000006b8  	strt	r0, [sp]    [ 4d f8 00 0e ]
+0x000006d2  	strt	r7, [r1, #8]    [ 41 f8 08 7e ]
+0x00000700  	strt	r4, [r1, #4]    [ 41 f8 04 4e ]
+0x0000071a  	strt	r6, [r1]    [ 41 f8 00 6e ]
+0x00000730  	strt	r7, [r1, #8]    [ 41 f8 08 7e ]
+0x00000758  	strt	r4, [r1, #4]    [ 41 f8 04 4e ]
+0x00000770  	strt	r6, [r1]    [ 41 f8 00 6e ]
+0x00000782  	strt	r7, [r1, #8]    [ 41 f8 08 7e ]
+0x000007aa  	strt	r4, [r1, #4]    [ 41 f8 04 4e ]
+0x000007c4  	strt	r6, [r1]    [ 41 f8 00 6e ]
+0x000007d6  	strt	r7, [r1, #8]    [ 41 f8 08 7e ]
+0x000007fe  	strt	r4, [r1, #4]    [ 41 f8 04 4e ]
+0x0000081a  	strt	r6, [r1]    [ 41 f8 00 6e ]
+0x0000081e  	bne.w	#-376    [ 7f f4 44 af ]
+0x0000084e  	strt	r12, [r2]    [ 42 f8 00 ce ]
+0x00000852  	b.w	#-466    [ ff f7 17 bf ]
+0x0000086e  	strt	r3, [sp]    [ 4d f8 00 3e ]
+0x00000872  	strt	r2, [sp, #4]    [ 4d f8 04 2e ]
+0x00000876  	strt	r1, [sp, #8]    [ 4d f8 08 1e ]
+0x0000095c  	bne.w	#-228    [ 7f f4 8e af ]
+0x00000bfc  	strt	r1, [r2]    [ 42 f8 00 1e ]
+0x00000c18  	strt	r6, [r2]    [ 42 f8 00 6e ]
+0x00000c2a  	strt	r6, [r2]    [ 42 f8 00 6e ]
+0x00000c3c  	strt	r6, [r2]    [ 42 f8 00 6e ]
+0x00000c4e  	strt	r6, [r2]    [ 42 f8 00 6e ]
+0x00000c64  	strt	r7, [r2]    [ 42 f8 00 7e ]
+0x00000c74  	strt	r7, [r2]    [ 42 f8 00 7e ]
+0x00000c84  	strt	r7, [r2]    [ 42 f8 00 7e ]
+0x00000c98  	strt	r4, [r2]    [ 42 f8 00 4e ]
+0x00000c9c  	bne.w	#-160    [ 7f f4 b0 af ]
+0x00000d20  	strbt	r1, [r0]    [ 00 f8 00 1e ]
+0x00000d2c  	strbt	r1, [r0]    [ 00 f8 00 1e ]
+0x00000d38  	strbt	r1, [r0]    [ 00 f8 00 1e ]
+0x00000d44  	strbt	r1, [r0]    [ 00 f8 00 1e ]
+0x00000d5a  	strt	r0, [r1]    [ 41 f8 00 0e ]
+0x00000d66  	strt	r0, [r1]    [ 41 f8 00 0e ]
+Total encoded .text bytes: 3480
+Verified encoded instruction stream
+Wrote ELF: build/beebs-tests/ndes-strd.o (.text: 3334 -> 3480 bytes)
+Total stores: 79
+Rewritten stores: 73
+Unchanged stores: 6
+Already-unprivileged stores: 0
+Unsupported stores: 6
+  t2STMDB_UPD: 3 (Store form not supported yet)
+  t2STMIA: 1 (Store form not supported yet)
+  tPUSH: 1 (Store form not supported yet)
+  tSTMIA_UPD: 1 (Store form not supported yet)
+Preserved IT blocks: 112
+Rewritten stores inside IT blocks: 0

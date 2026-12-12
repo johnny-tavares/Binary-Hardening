@@ -15,6 +15,7 @@ add_definitions(${LLVM_DEFINITIONS})
 
 add_executable(binary-silhouette
     src/main.cpp
+    src/ElfRewrite.cpp
 )
 
 llvm_map_components_to_libnames(LLVM_LIBS
